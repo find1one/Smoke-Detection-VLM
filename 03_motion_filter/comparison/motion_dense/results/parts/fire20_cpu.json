@@ -1,0 +1,17 @@
+{
+  "video_id": "fire20",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 320,
+  "height": 240,
+  "frames": 5960,
+  "fps": 9.0,
+  "lag_frames": 27,
+  "seconds": {
+    "decode_gray_blur": 1.8613581000827253,
+    "diff1": 0.8672139018890448,
+    "diff3s": 1.3266323020798154,
+    "mog2": 5.028637398558203
+  },
+  "elapsed_s": 9.207877799984999
+}

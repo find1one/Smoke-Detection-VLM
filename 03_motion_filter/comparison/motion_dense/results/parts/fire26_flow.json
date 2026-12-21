@@ -1,0 +1,15 @@
+{
+  "video_id": "fire26",
+  "mode": "flow",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "width": 720,
+  "height": 576,
+  "frames": 851,
+  "fps": 7.0,
+  "lag_frames": 21,
+  "seconds": {
+    "decode_gray_blur": 1.162884499935899,
+    "flow": 4.842352699604817
+  },
+  "elapsed_s": 6.0231419000192545
+}

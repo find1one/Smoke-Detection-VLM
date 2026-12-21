@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>烟雾初筛 · 原分辨率逐帧对照</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;color:#183235;background:#f3f6f5;font-variant-numeric:tabular-nums}
+body{max-width:1300px;padding:28px clamp(14px,3vw,42px);margin:auto}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(22px,3vw,31px);letter-spacing:.02em}
+h2{font-size:18px}p,.dim{color:#506769}a{color:#11695f;text-underline-offset:.2em}
+header,nav,figcaption,.section{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:20px;border-bottom:1px solid #bfceca}
+nav,.section{margin:20px 0 14px}
+select{font:inherit;color:inherit;padding:6px 10px;border-radius:7px;border:1px solid #95aba6;background:white;max-width:100%}
+.stage{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:start}
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+img{display:block;width:100%;height:auto;border-radius:5px}
+figcaption{font-size:14px;margin:0 0 7px;font-weight:600}
+.detail,.refs{font-size:13px;margin-top:8px}
+.refs{display:flex;gap:20px;flex-wrap:wrap}
+.sent{color:#066756}.skip{color:#646d6d}
+table{border-collapse:collapse;width:100%;min-width:644px}
+.table{overflow:auto;background:white;border-radius:8px}
+th,td{text-align:right;padding:10px 14px;border-bottom:1px solid #e1e8e5;white-space:nowrap}
+th{text-align:right;font-size:13px;color:#4b6562;font-weight:500;background:#e4ede9}
+td:first-child,th:first-child{text-align:left}
+small{display:block;color:#526764;margin-top:10px}
+footer{margin:24px 0;display:flex;gap:22px;flex-wrap:wrap;font-size:14px}
+@media(max-width:870px){.stage{grid-template-columns:1fr}body{max-width:720px}.methods{gap:12px}figcaption{font-size:13px;gap:4px}}
+@media(max-width:440px){.methods{grid-template-columns:1fr}}
+</style>
+<header><div><h1>烟雾初筛 · 同帧对照</h1>
+<p>原始分辨率　/　11 段视频　/　35,566 帧</p></div>
+<a href="../README.md">实验说明</a></header>
+<main>
+<nav><label>案例　<select id="frame"></select></label><span class="dim">白色为运动区域，点图查看原始像素</span></nav>
+<section class="stage" aria-live="polite">
+  <div><figure><figcaption><span id="label"></span><span id="size"></span></figcaption>
+    <a id="original" target="_blank" rel="noopener"><img id="current" alt="当前解码帧"></a>
+    <div class="refs"><a id="previous" target="_blank" rel="noopener"></a><a id="lag" target="_blank" rel="noopener"></a></div>
+    <p class="detail">两张参考帧已转灰度并平滑。图中百分比为最大一块相连白色区域占全画面的比例，达到 0.05% 即送检。烟雾标签只用于评分。</p>
+  </figure></div>
+  <div class="methods" id="masks"></div>
+</section>
+<section>
+  <div class="section"><h2>送检效果</h2><label>统计范围　<select id="video"></select></label></div>
+  <div class="table"><table>
+    <thead><tr><th>方法</th><th>总送检率</th><th>有烟保留率</th><th>无烟送检率</th><th>有烟送检</th><th>有烟跳过</th><th>无烟送检</th><th>无烟跳过</th></tr></thead>
+    <tbody id="metrics"></tbody></table></div>
+  <small id="counts" aria-live="polite"></small>
+  <small>每段首帧直接送检。不确定帧计入送检量，跳过烟雾评分。没有无烟帧的片段用 — 标记无烟送检率。运动可能来自画面中的任何位置。</small>
+</section>
+</main>
+<footer><a href="scores.csv">逐帧得分</a><a href="metrics.csv">全部指标</a><a href="first_positive.csv">首次出现烟雾</a><a href="timing.json">计时记录</a></footer>
+<script id="records" type="application/json">__RECORDS__</script>
+<script>
+const data=JSON.parse(document.getElementById("records").textContent)
+const el=id=>document.getElementById(id)
+const names={diff1:"相邻帧差",diff3s:"跨 3 秒帧差",mog2:"MOG2",flow:"Farnebäck 光流"}
+const pct=(s,n=2)=>s===""?"—":(Number(s)*100).toFixed(n)+"%"
+const key=r=>r.video_id+"_"+r.frame_id
+const truth=r=>({"1":"有烟","0":"无烟","U":"不确定"})[r.smoke_gt]
+const add=(id,text,value)=>el(id).add(new Option(text,value))
+const format=n=>Number(n).toLocaleString("zh-CN")
+function showFrame(){
+  const r=data.cases.find(c=>key(c)===el("frame").value)
+  const base="cases/"+key(r)+"/"
+  el("original").href=el("current").src=base+"current.png"
+  el("label").textContent=r.video_id+" · 第 "+r.frame_id+" 帧 · 标注"+truth(r)
+  el("size").textContent=r.width+" × "+r.height
+  el("previous").href=base+"previous_gray.png"
+  el("previous").textContent="上一帧　#"+r.prev_id
+  el("lag").href=base+"lag_gray.png"
+  el("lag").textContent="跨间隔参考帧　#"+r.lag_id
+  el("masks").replaceChildren()
+  for(const [k,label] of Object.entries(names)){
+    const sent=Number(r[k+"_keep"])===1
+    const node=document.createElement("figure")
+    const caption=document.createElement("figcaption")
+    const status=document.createElement("span")
+    status.className=sent?"sent":"skip"
+    status.textContent=(sent?"送检　":"跳过　")+pct(r[k],4)
+    caption.append(label,status)
+    const a=document.createElement("a"),img=document.createElement("img")
+    a.href=img.src=base+k+".png"
+    a.target="_blank"
+    a.rel="noopener"
+    img.alt=label+"运动区域"
+    a.append(img)
+    node.append(caption,a)
+    el("masks").append(node)
+  }
+}
+function showMetrics(){
+  const group=data.metrics.filter(r=>r.video_id===el("video").value)
+  el("metrics").replaceChildren()
+  for (const r of group){
+    const tr=document.createElement("tr")
+    for(const text of [names[r.method],pct(r.keep_rate),pct(r.recall),pct(r.fpr),...[r.TP,r.FN,r.FP,r.TN].map(format)]){
+      const td=document.createElement("td")
+      td.textContent=text
+      tr.append(td)
+    }
+    el("metrics").append(tr)
+  }
+  const r=group[0]
+  el("counts").textContent="总计 "+format(r.frames)+" 帧　·　有烟 "+format(+r.TP + +r.FN)+"　·　无烟 "+format(+r.FP + +r.TN)+"　·　不确定 "+format(r.frames-r.scored)
+}
+for(const r of data.cases) add("frame",r.video_id+"　#"+r.frame_id+"　"+truth(r),key(r))
+for(const v of new Set(data.metrics.map(r=>r.video_id)))add("video",v==="all"?"全部 11 段":v,v)
+el("frame").value="fire22_651"
+el("frame").onchange=showFrame
+el("video").onchange=showMetrics
+showFrame()
+showMetrics()
+</script>
+</html>

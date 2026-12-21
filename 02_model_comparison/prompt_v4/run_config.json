@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_commit": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "clip_frames": 4,
+  "interval_s": 1.0,
+  "jpeg_quality": 90,
+  "prompt_sha256": "30f9d97e452cec26f0e554ec171cbb22c729361809bc6a3a415321680686d807",
+  "prompt": "Judge only the LAST frame of this fixed-camera surveillance video. Answer two independent questions.\n\nsmoke: Is visible smoke from a fire directly present? Set smoke=true only if you can clearly identify a distinct smoke plume or fire smoke in the last frame. Exclude fog, clouds, dust, steam, vehicle exhaust, headlights, glare, light bloom, reflections, shadows, and low-contrast haze or blur. If a region is ambiguous or you are unsure whether it is fire smoke, set smoke=false.\n\nfire: Is a distinct open flame itself directly visible? Here, fire=true requires clearly seeing actual bright open flames (not merely knowing a wildfire is present). Smoke alone, a large wildfire smoke plume, an inferred fire at the base of smoke, an isolated orange glow, reflections, and lights are insufficient and MUST result in fire=false. If you are unsure whether a bright spot is an actual flame, set fire=false.\n\nDo not infer visibility or carry a detection forward from earlier frames. Return exactly one JSON object with one short objective visual evidence string FIRST, followed by boolean keys smoke and fire, for example {\"evidence\":\"no visible smoke or flame\",\"smoke\":false,\"fire\":false}. Your boolean values must strictly match your evidence: set fire=true only if evidence explicitly describes a directly visible flame.",
+  "gt_sha256": "530d239f922d839fd8fbea5e708ac9503e4f9436afdfacf389ecad7a6ac06d60",
+  "batch_size": 16,
+  "expected_windows": 2547,
+  "torch": "2.11.0+cu128",
+  "transformers": "5.17.0",
+  "qwen_vl_utils": "0.0.14",
+  "archived_inputs_config_sha256": "36a2d11f87bd3ff16a1100cf03a7fa79c43fe7b60233d50d8e0c0434bc992839"
+}

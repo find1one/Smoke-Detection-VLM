@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>稠密光流同帧对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px;max-width:1440px;background:#101925;color:#e8eff6;font:15px/1.6 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+h1{font-size:25px;margin:0}p,small{color:#b5c7d9}p{margin:6px 0 14px}button,select{font:inherit;color:inherit;background:#1c3045;border:1px solid #425971;padding:6px 11px;border-radius:6px;cursor:pointer;max-width:100%}button:hover,select:hover{border-color:#89e7e1}nav,header{display:flex;gap:10px;flex-wrap:wrap;align-items:center}header{justify-content:space-between}#summary{color:#8ce0dc;font-weight:bold}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}figure{margin:0;min-width:0}figcaption{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:6px 0}figure>img,.stack{display:block;width:100%;cursor:zoom-in}figure>img,.stack img{width:100%;display:block}.stack{position:relative}canvas{width:100%;height:100%;position:absolute;inset:0}small img{width:70px;height:9px}table{border-collapse:collapse;width:100%;text-align:right}td,th{padding:7px;border-bottom:1px solid #34465a;white-space:nowrap}tr.active{background:#203d4a}a{color:#8ce0dc}dialog{background:#101925;color:inherit;border:none;max-width:98vw;padding:10px}dialog::backdrop{background:#000c}dialog img{display:block;max-height:82vh;width:min(92vw,1160px);object-fit:contain}#data{overflow:auto}b{color:#ffcb66}em{color:#cf9eff;font-style:normal}
+@media(max-width:930px){main{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){main{grid-template-columns:1fr}body{padding:12px}}
+
+.pairOnly{display:none}
+body.compare .pairOnly{display:block}
+.compare main{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1160px;margin:14px auto}
+.compare .single{display:none}
+.compare figure{display:flex;flex-direction:column;justify-content:flex-end}
+.compare figure.pairOnly{display:flex}
+.compare figcaption{font-weight:600}
+.compare small{font-weight:400}
+#methods{margin:16px 0 8px;display:flex;gap:10px;flex-wrap:wrap}
+#methods button[aria-pressed=true]{color:#101925;background:#8ce0dc;font-weight:600}
+#compareFrame{margin-left:auto;align-self:center}
+#compareFrame,#summary,#naiveInfo{color:#8ce0dc}
+#compareIntro{font-size:14px;margin:8px 0}
+.compare #detail{margin-top:20px}
+.compare .optResult{order:2}.compare .optFlow{order:4}.compare .optMag{order:6}
+.compare .optStart{order:8}.compare .optEnd{order:9}.compare .optVar{order:10}
+@media(max-width:650px){.compare main{gap:6px}.compare figcaption{font-size:13px;line-height:1.45}#compareFrame{margin-left:0}}
+</style><body class="compare">
+<header><h1>稠密光流同帧对照</h1><div><a href="paired.jpg">四例同帧对照 ↗</a>　<a href="overview.jpg">优化版四例总览 ↗</a></div></header>
+<div id="methods"><button id="both" aria-pressed="true">同帧对照</button><button id="solo" aria-pressed="false">优化版详情</button><strong id="compareFrame"></strong></div>
+<p class="single">5 秒窗口 · 31 帧 · 累计位移 ≥ 4 px · 面积 ≥ 0.05% · HSV 关闭　｜　案例分类按阈值 8.8 固定</p>
+<nav><select id="video" aria-label="视频"></select><button id="back">上一例</button><select id="item" aria-label="窗口"></select><button id="next">下一例</button><label>优化版阈值 <select id="limit"></select></label><span id="summary" aria-live="polite"></span></nav>
+<p id="compareIntro" class="pairOnly">左侧为相邻帧，右侧为 5 秒累加。两侧均要求面积 ≥ 0.05%。案例名称按优化版阈值 8.8 固定，调整阈值只改变右侧筛选。<br><b>橙色通过</b>　<em>紫色拦截</em>　青框在左侧标最大块，右侧默认标最高分区域。点击图片放大。</p>
+<main>
+<figure class="pairOnly" style="order:1"><figcaption>Naive · 相邻帧 <small id="naiveInfo"></small></figcaption><img id="naive_overlay" alt="Naive 区域"></figure>
+<figure class="pairOnly" style="order:3"><figcaption>相邻帧光流 <small>位移 &gt; 0.5 px · 亮度上限 1.5 px</small></figcaption><img id="naive_flow" alt="相邻帧方向"></figure>
+<figure class="pairOnly" style="order:5"><figcaption>相邻帧幅度 <small>0 <img src="inferno.png" alt="由暗至亮"> 2 px</small></figcaption><img id="naive_mag" alt="相邻帧幅度"></figure>
+<figure class="pairOnly" style="order:7"><figcaption>Naive · 前一帧 <small id="prevNum"></small></figcaption><img id="naive_prev" alt="前一帧"></figure>
+<figure class="optStart"><figcaption>5 秒前 <small id="f0"></small></figcaption><img id="start" alt="窗口起点"></figure>
+<figure class="optEnd"><figcaption>两侧共用末帧 <small id="f1"></small></figcaption><img id="end" alt="窗口末帧"></figure>
+<figure class="optResult"><figcaption>优化版 · 5 秒累加 <small id="optInfo"></small><small class="single"><b>橙色通过</b>　<em>紫色拦截</em>　青框选中</small></figcaption><div class="stack"><img id="base" alt="候选叠加"><canvas id="mask"></canvas></div></figure>
+<figure class="optFlow"><figcaption>累计光流 <small><span style="color:#ff5656">→</span>　<span style="color:#9aff40">↓</span>　<span style="color:cyan">←</span>　<span style="color:#bd8bff">↑</span>　亮度上限 12 px</small></figcaption><img id="flow" alt="光流方向"></figure>
+<figure class="optMag"><figcaption>累计幅度 <small>0 <img src="inferno.png" alt="由暗至亮"> 16 px</small></figcaption><img id="mag" alt="累计幅度"></figure>
+<figure class="optVar"><figcaption>优化版 · 像素时间方差 <small>0 <img src="viridis.png" alt="由紫至黄"> 2 px²</small></figcaption><img id="var" alt="各像素时间方差"></figure>
+</main>
+<p class="pairOnly">两侧方向色相一致。Naive 计算当前帧指向前一帧的反向光流，仅显示时取反。亮度在各自位移门槛的 3 倍封顶，幅度图在 4 倍封顶，同色表示相同门槛倍数，不能直接比较绝对速度。Naive 使用高斯平滑和 3×3 开运算。优化版用 31 帧正向光流累加，位移 ≥ 4 px，再按区域比值筛选。</p><strong>优化版区域明细</strong>
+<p id="detail"></p><div id="data"><table><thead><tr><th>选择区域</th><th>位置 x, y</th><th>宽 × 高</th><th>像素数</th><th>平均累计幅度</th><th>区域时空方差</th><th>幅度 / 方差</th><th>判定</th></tr></thead><tbody id="body"></tbody></table></div>
+<p>点击图像放大，点击区域编号定位。区域按比值降序排列，任一区域超过阈值即送检。下排图使用跨视频固定色标，超出上限按上限显示。像素时间方差只反映同一点随时间的波动，表中方差还包括区域内不同位置的差异。青框不是烟雾标注。</p>
+<dialog id="zoom"><button onclick="this.parentNode.close()">关闭</button><div style="position:relative"><img alt="放大查看"></div></dialog>
+<script src="naive.js"></script><script src="cases.js"></script><script src="masks.js"></script>
+<script>
+const el=id=>document.getElementById(id),v=el('video'),item=el('item'),lim=el('limit'),can=el('mask'),ctx=can.getContext('2d'),zoom=el('zoom')
+for(let x of ['fire20','fire23','fire28'])v.add(new Option(x,x))
+for(let x of [0,5,8,8.5,8.8,9,10,12,15,20,25,50,100])lim.add(new Option(x||'关闭',x))
+lim.value='8.8'
+let c,idx=0,map,selected=0
+function mode(both){
+document.body.classList.toggle('compare',both)
+el('both').setAttribute('aria-pressed',both);el('solo').setAttribute('aria-pressed',!both)}
+el('both').onclick=()=>mode(true);el('solo').onclick=()=>mode(false)
+function list(){item.length=0;cases.forEach((x,j)=>{if(x.v===v.value)item.add(new Option('#'+x.i+'　'+x.tag,j))});load()}
+function load(){idx=+item.value;c=cases[idx];selected=0;map=null;can.width=1
+let path=c.v+'_'+c.i+'/'
+const a=naive[c.v+'_'+c.i]
+for(let id of ['naive_overlay','naive_flow','naive_mag','naive_prev'])el(id).src=path+id+'.png'
+el('naiveInfo').textContent=(a.naive?'送检':'跳过')+' · '+a.count+' 块通过 · 最大 '+a.peak+' px²'
+el('prevNum').textContent='#'+(c.i-1)
+el('compareFrame').textContent=c.v+'  /  #'+c.i+'  /  '+(c.gt==='1'?'有烟':'无烟')
+el('optInfo').textContent='';el('summary').textContent=''
+for(let id of ['start','end','base','flow','mag','var'])el(id).src=path+(id==='base'?'end':id)+'.png'
+el('f0').textContent='#'+(c.i-c.fps*5);el('f1').textContent='#'+c.i+' · '+(c.gt==='1'?'有烟':'无烟')
+let im=new Image(),j=idx;im.onload=()=>{if(j!==idx)return;can.width=im.width;can.height=im.height;ctx.drawImage(im,0,0);map=ctx.getImageData(0,0,im.width,im.height).data;paint()};im.src='data:image/png;base64,'+masks[idx]}
+function paint(){if(!map)return
+let t=+lim.value,n=c.regions.filter(r=>r[0]>t).length,w=can.width,h=can.height,p=ctx.createImageData(w,h)
+for(let i=0;i<map.length;i+=4)if(map[i])p.data.set(c.regions[map[i]-1][0]>t?[253,191,65,183]:[172,135,231,183],i)
+ctx.putImageData(p,0,0)
+let z=c.regions[selected]
+if(z){ctx.strokeStyle='#28ffff';ctx.lineWidth=w>500?3:2;ctx.strokeRect(Math.max(1,z[4]-2),Math.max(1,z[5]-2),Math.min(w-2,z[4]+z[6]+2)-Math.max(1,z[4]-2),Math.min(h-2,z[5]+z[7]+2)-Math.max(1,z[5]-2))}
+el('optInfo').textContent=(n?'送检':'跳过')+' · '+n+' / '+c.regions.length+' 块通过 · 最高分 '+(c.regions[0]?.[0].toFixed(3)??'—')
+el('summary').textContent='优化版 '+(n?'送检':'跳过')+'　'+n+' / '+c.regions.length+' 个区域通过'
+el('detail').textContent=z?'选中区域 '+(selected+1)+'　·　'+(Math.min(z[4],z[5],w-z[4]-z[6],h-z[5]-z[7])===0?'接触画面边界':'未接触画面边界')+'　·　'+w+' × '+h:'没有达到面积门槛的候选区域'
+el('body').innerHTML=c.regions.map(([s,m,a,b,x,y,l,h],j)=>'<tr class="'+(j===selected?'active':'')+'"><td><button onclick="selected='+j+';paint()">'+(j+1)+'</button></td><td>'+x+', '+y+'</td><td>'+l+' × '+h+'</td><td>'+b+'</td><td>'+m.toFixed(3)+'</td><td>'+a.toFixed(4)+'</td><td>'+s.toFixed(3)+'</td><td>'+(s>t?'<b>通过</b>':'<em>拦截</em>')+'</td></tr>').join('')}
+v.onchange=list;item.onchange=load;lim.onchange=paint
+function step(d){item.selectedIndex=(item.selectedIndex+d+item.length)%item.length;load()}
+el('back').onclick=()=>step(-1);el('next').onclick=()=>step(1)
+document.querySelectorAll('figure>img,.stack').forEach(x=>x.onclick=()=>{
+let img=zoom.querySelector('img');img.src=x.src||el('base').src;zoom.querySelector('canvas')?.remove()
+img.style.cssText='width:min(90vw,'+(can.width/can.height*78)+'vh);height:auto'
+if(!x.src){let copy=can.cloneNode();copy.getContext('2d').drawImage(can,0,0);img.parentElement.append(copy)}
+zoom.showModal()})
+list()
+</script></html>

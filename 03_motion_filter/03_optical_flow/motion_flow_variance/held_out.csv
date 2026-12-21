@@ -1,0 +1,4 @@
+video,threshold,pos,pos_n,neg,neg_n,total,total_n,aligned,aligned_n,regular,regular_n,seq_delay,seq_reg_delay
+fire20,8,171,173,381,474,563,658,5,5,5,5,0.0,0.8889
+fire23,8,704,712,112,150,820,867,5,5,5,5,0.0,0.8571
+fire28,14,150,197,20,40,170,237,1,5,1,5,2.0,1.8

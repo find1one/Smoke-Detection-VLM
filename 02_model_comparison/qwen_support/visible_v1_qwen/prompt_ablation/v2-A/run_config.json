@@ -1,0 +1,35 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "model_commit": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt": "Judge only the LAST frame of this fixed-camera video. Answer two independent questions.\n\nsmoke: Is smoke from combustion directly visible? Set smoke=true only if you can clearly identify visible smoke from combustion in the last frame. Exclude fog, clouds, dust, steam, and vehicle exhaust. If a region is ambiguous or you are unsure whether it is smoke, set smoke=false.\n\nfire: Is a distinct flame itself directly visible? Set fire=true only if you can distinguish a visible flame from its surroundings in the last frame. Smoke alone, an inferred fire, an isolated orange glow, reflections, and lights are insufficient. If you see smoke but cannot identify an actual flame, use smoke=true and fire=false.\n\nDo not carry a detection forward from earlier frames. Return exactly one JSON object with boolean keys smoke and fire and one short evidence string, for example {\"smoke\":false,\"fire\":false,\"evidence\":\"clear scene\"}.",
+  "prompt_sha256": "f6dafc9df0cbfbaecf7c8cf324705492ddf05e65acbcc1e9501e6e1cce7322c1",
+  "clip_frames": 4,
+  "interval_s": 1.0,
+  "jpeg_quality": 90,
+  "batch_size": 16,
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.17.0",
+  "qwen_vl_utils": "0.0.14",
+  "destination": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\v2-A",
+  "video_names": [
+    "Fire1",
+    "Fire2",
+    "Fire5",
+    "Fire7",
+    "Fire8",
+    "fire20",
+    "fire22",
+    "fire23",
+    "fire26",
+    "fire28",
+    "fire29"
+  ],
+  "excluded": [
+    "fire18",
+    "fire21",
+    "fire25"
+  ],
+  "pilot": false,
+  "expected_windows": 870
+}

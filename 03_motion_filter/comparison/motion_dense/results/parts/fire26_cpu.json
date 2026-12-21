@@ -1,0 +1,17 @@
+{
+  "video_id": "fire26",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 720,
+  "height": 576,
+  "frames": 851,
+  "fps": 7.0,
+  "lag_frames": 21,
+  "seconds": {
+    "decode_gray_blur": 1.703503999102395,
+    "diff1": 0.5633140008430928,
+    "diff3s": 1.2828495004214346,
+    "mog2": 3.351017899112776
+  },
+  "elapsed_s": 6.928682099969592
+}

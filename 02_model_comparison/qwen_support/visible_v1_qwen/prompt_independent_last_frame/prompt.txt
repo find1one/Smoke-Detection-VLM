@@ -1,0 +1,7 @@
+Judge only the LAST frame of this fixed-camera video. Answer two independent questions.
+
+smoke: Is smoke from combustion directly visible? Exclude fog, clouds, dust, steam, and vehicle exhaust.
+
+fire: Is a distinct flame itself directly visible? Set fire=true only if you can distinguish a visible flame from its surroundings in the last frame. Smoke alone, an inferred fire, an isolated orange glow, reflections, and lights are insufficient. If you see smoke but cannot identify an actual flame, use smoke=true and fire=false.
+
+Do not carry a detection forward from earlier frames. Return exactly one JSON object with boolean keys smoke and fire and one short evidence string, for example {"smoke":false,"fire":false,"evidence":"clear scene"}.

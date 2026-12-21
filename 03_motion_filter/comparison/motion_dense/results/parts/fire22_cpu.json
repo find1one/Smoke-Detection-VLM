@@ -1,0 +1,17 @@
+{
+  "video_id": "fire22",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 480,
+  "height": 272,
+  "frames": 7706,
+  "fps": 25.0,
+  "lag_frames": 75,
+  "seconds": {
+    "decode_gray_blur": 3.296476799529046,
+    "diff1": 0.8974230010062456,
+    "diff3s": 3.374029100232292,
+    "mog2": 10.179746494686697
+  },
+  "elapsed_s": 17.95409740001196
+}

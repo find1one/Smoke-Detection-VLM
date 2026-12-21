@@ -1,0 +1,15 @@
+{
+  "elapsed_s": 199.778960799973,
+  "opencv": "4.10.0",
+  "source_sha256": "ebeb67da93d367e4ece9bf0bf4b2498339df2a54038e2543d9f7d64e8d04c0e0",
+  "script_sha256": "075ca54e4d95a911556eeac816876ea2776671a4a73537bce600c0f5e38e3333",
+  "workers": 7,
+  "frames": 35566,
+  "new": {
+    "s05": 0.5,
+    "s1": 1,
+    "s2": 2,
+    "s5": 5,
+    "s10": 10
+  }
+}

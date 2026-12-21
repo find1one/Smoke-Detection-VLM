@@ -1,0 +1,166 @@
+{
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "prompt": "You are inspecting a fixed-camera surveillance video. Judge ONLY the LAST frame. Is visible smoke from a fire, or a visible flame, present in that last frame? Do not infer visibility from earlier frames. Do not confuse clouds, fog, dust, steam, vehicle exhaust, headlights, or reflections with fire smoke or flame. Return exactly one JSON object with boolean keys smoke and fire and a short evidence string, for example {\"smoke\":false,\"fire\":false,\"evidence\":\"clear scene\"}.",
+  "prompt_sha256": "98763cb24836c14216e7c44ce747bd61862da51bf193941059d609a14f357577",
+  "label_sha256": "fe49b53275732b7ef1382189499f9b0b8c9be644e7b4e4b40a803c9f09806e39",
+  "label_file": "FrameTag_all14_union_provisional.xlsx",
+  "binary_label_mode": true,
+  "interval_s": 1.0,
+  "clip_frames": 4,
+  "jpeg_quality": 90,
+  "max_anchors": 0,
+  "selected_videos": [
+    "Fire1",
+    "Fire2",
+    "Fire5",
+    "Fire7",
+    "Fire8",
+    "fire18",
+    "fire20",
+    "fire21",
+    "fire22",
+    "fire23",
+    "fire25",
+    "fire26",
+    "fire28",
+    "fire29"
+  ],
+  "video_metadata": {
+    "Fire1": {
+      "video": "Fire1",
+      "path": "D:\\FirstSelectedvideos\\Fire1.mp4",
+      "fps": 30.0,
+      "frame_count": 1863,
+      "spreadsheet_whole_frames": 1863,
+      "stride_frames": 30,
+      "decode_save_s": 6.7005
+    },
+    "Fire2": {
+      "video": "Fire2",
+      "path": "D:\\FirstSelectedvideos\\Fire2.mp4",
+      "fps": 30.0,
+      "frame_count": 1183,
+      "spreadsheet_whole_frames": 1183,
+      "stride_frames": 30,
+      "decode_save_s": 4.3144
+    },
+    "Fire5": {
+      "video": "Fire5",
+      "path": "D:\\FirstSelectedvideos\\Fire5.mp4",
+      "fps": 30.0,
+      "frame_count": 299,
+      "spreadsheet_whole_frames": 299,
+      "stride_frames": 30,
+      "decode_save_s": 1.0647
+    },
+    "Fire7": {
+      "video": "Fire7",
+      "path": "D:\\FirstSelectedvideos\\Fire7.mp4",
+      "fps": 30.0,
+      "frame_count": 1947,
+      "spreadsheet_whole_frames": 1947,
+      "stride_frames": 30,
+      "decode_save_s": 7.0022
+    },
+    "Fire8": {
+      "video": "Fire8",
+      "path": "D:\\FirstSelectedvideos\\Fire8.mp4",
+      "fps": 30.0,
+      "frame_count": 2999,
+      "spreadsheet_whole_frames": 2999,
+      "stride_frames": 30,
+      "decode_save_s": 10.8472
+    },
+    "fire18": {
+      "video": "fire18",
+      "path": "D:\\FirstSelectedvideos\\fire18.avi",
+      "fps": 10.0,
+      "frame_count": 606,
+      "spreadsheet_whole_frames": 606,
+      "stride_frames": 10,
+      "decode_save_s": 0.2061
+    },
+    "fire20": {
+      "video": "fire20",
+      "path": "D:\\FirstSelectedvideos\\fire20.avi",
+      "fps": 9.0,
+      "frame_count": 5960,
+      "spreadsheet_whole_frames": 5960,
+      "stride_frames": 9,
+      "decode_save_s": 1.0741
+    },
+    "fire21": {
+      "video": "fire21",
+      "path": "D:\\FirstSelectedvideos\\fire21.avi",
+      "fps": 10.0,
+      "frame_count": 83,
+      "spreadsheet_whole_frames": 83,
+      "stride_frames": 10,
+      "decode_save_s": 0.0832
+    },
+    "fire22": {
+      "video": "fire22",
+      "path": "D:\\FirstSelectedvideos\\fire22.avi",
+      "fps": 25.0,
+      "frame_count": 7706,
+      "spreadsheet_whole_frames": 7706,
+      "stride_frames": 25,
+      "decode_save_s": 1.1121
+    },
+    "fire23": {
+      "video": "fire23",
+      "path": "D:\\FirstSelectedvideos\\fire23.avi",
+      "fps": 7.0,
+      "frame_count": 6103,
+      "spreadsheet_whole_frames": 6103,
+      "stride_frames": 7,
+      "decode_save_s": 7.8728
+    },
+    "fire25": {
+      "video": "fire25",
+      "path": "D:\\FirstSelectedvideos\\fire25.avi",
+      "fps": 10.0,
+      "frame_count": 141,
+      "spreadsheet_whole_frames": 141,
+      "stride_frames": 10,
+      "decode_save_s": 0.0502
+    },
+    "fire26": {
+      "video": "fire26",
+      "path": "D:\\FirstSelectedvideos\\fire26.avi",
+      "fps": 7.0,
+      "frame_count": 851,
+      "spreadsheet_whole_frames": 851,
+      "stride_frames": 7,
+      "decode_save_s": 1.0979
+    },
+    "fire28": {
+      "video": "fire28",
+      "path": "D:\\FirstSelectedvideos\\fire28.avi",
+      "fps": 25.0,
+      "frame_count": 6046,
+      "spreadsheet_whole_frames": 6046,
+      "stride_frames": 25,
+      "decode_save_s": 0.7497
+    },
+    "fire29": {
+      "video": "fire29",
+      "path": "D:\\FirstSelectedvideos\\fire29.avi",
+      "fps": 10.0,
+      "frame_count": 609,
+      "spreadsheet_whole_frames": 609,
+      "stride_frames": 10,
+      "decode_save_s": 0.6774
+    }
+  },
+  "python": "3.12.6",
+  "require_all_videos": true,
+  "inference_only": false,
+  "label_basis": "1-based inclusive intervals; 1-based decoded frame index",
+  "note": "Constant-FPS assumption; pilot or partial runs cannot be reported as full-set metrics.",
+  "load_seconds": 13.7403,
+  "load_seconds_includes_any_first_run_download": true,
+  "torch": "2.11.0+cu128",
+  "transformers": "5.17.0",
+  "model_commit": "89644892e4d85e24eaac8bacfd4f463576704203"
+}

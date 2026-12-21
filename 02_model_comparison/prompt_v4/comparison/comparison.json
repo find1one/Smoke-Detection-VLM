@@ -1,0 +1,111 @@
+{
+  "gt_sha256": "530d239f922d839fd8fbea5e708ac9503e4f9436afdfacf389ecad7a6ac06d60",
+  "frozen_frame_count": 2547,
+  "frozen_key_sha256": "e4e4b7d42e64dd744ad2f9493518c4894b3f918a6bbac6d577608fcc2106fb94",
+  "eligible_frames": {
+    "smoke": {
+      "N": 2495,
+      "eligible_key_sha256": "b97775f132526538f86ce534fe292376936ca68bd6b2071706ef0b4862f8d45f"
+    },
+    "flame": {
+      "N": 2523,
+      "eligible_key_sha256": "3dc59e456e9b11c2378f240eeea521def0a6be020cede3d5325732d3b27728ce"
+    },
+    "union": {
+      "N": 2502,
+      "eligible_key_sha256": "8d6fe41d9316b8b84fbdeebf70aefe4d13c8941e38e1b85066f7c78f69fb3e6d"
+    }
+  },
+  "all_prompts_match_frozen_keys": true,
+  "all_prompts_match_N_per_target": true,
+  "metrics": {
+    "v3": {
+      "smoke": {
+        "scored": 2495,
+        "skipped_u": 52,
+        "TP": 1722,
+        "TN": 634,
+        "FP": 57,
+        "FN": 82,
+        "accuracy": 0.9442885771543086,
+        "precision": 0.9679595278246206,
+        "recall": 0.9545454545454546,
+        "f1": 0.9612056935528887,
+        "fpr": 0.0824891461649783,
+        "N": 2495
+      },
+      "flame": {
+        "scored": 2523,
+        "skipped_u": 24,
+        "TP": 11,
+        "TN": 2482,
+        "FP": 24,
+        "FN": 6,
+        "accuracy": 0.9881093935790726,
+        "precision": 0.3142857142857143,
+        "recall": 0.6470588235294118,
+        "f1": 0.4230769230769231,
+        "fpr": 0.009577015163607342,
+        "N": 2523
+      },
+      "union": {
+        "scored": 2502,
+        "skipped_u": 45,
+        "TP": 1724,
+        "TN": 634,
+        "FP": 57,
+        "FN": 87,
+        "accuracy": 0.9424460431654677,
+        "precision": 0.9679955081414935,
+        "recall": 0.9519602429596907,
+        "f1": 0.9599109131403119,
+        "fpr": 0.0824891461649783,
+        "N": 2502
+      }
+    },
+    "v4": {
+      "smoke": {
+        "scored": 2495,
+        "skipped_u": 52,
+        "TP": 1664,
+        "TN": 682,
+        "FP": 9,
+        "FN": 140,
+        "accuracy": 0.9402805611222445,
+        "precision": 0.9946204423191871,
+        "recall": 0.9223946784922394,
+        "f1": 0.9571469657750935,
+        "fpr": 0.013024602026049204,
+        "N": 2495
+      },
+      "flame": {
+        "scored": 2523,
+        "skipped_u": 24,
+        "TP": 12,
+        "TN": 1039,
+        "FP": 1467,
+        "FN": 5,
+        "accuracy": 0.4165675782798256,
+        "precision": 0.008113590263691683,
+        "recall": 0.7058823529411765,
+        "f1": 0.016042780748663103,
+        "fpr": 0.5853950518754988,
+        "N": 2523
+      },
+      "union": {
+        "scored": 2502,
+        "skipped_u": 45,
+        "TP": 1666,
+        "TN": 682,
+        "FP": 9,
+        "FN": 145,
+        "accuracy": 0.938449240607514,
+        "precision": 0.9946268656716418,
+        "recall": 0.9199337382661513,
+        "f1": 0.9558232931726908,
+        "fpr": 0.013024602026049204,
+        "N": 2502
+      }
+    }
+  }
+}

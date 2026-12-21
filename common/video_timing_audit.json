@@ -1,0 +1,1975 @@
+{
+  "scope": "Recorded playback timestamps are not proof of original recording cadence. Visible clock readings have no inferred timezone or time-gap interpolation. The audit does not modify sample inclusion or labels.",
+  "videos": {
+    "Fire1": {
+      "decoded_frames": 1863,
+      "playback_fps": 30.0,
+      "last_frame_playback_s": 62.066667,
+      "benchmark_anchors": 63,
+      "watermark": "visible_date_and_clock",
+      "capture_speed": "time_lapse_nonuniform",
+      "watermark_span_s": 10797.76,
+      "adjacent_anchor_watermark_gap_s": {
+        "min": 94.53,
+        "median": 126.495,
+        "max": 1221.48
+      },
+      "four_full_anchor_watermark_span_s": {
+        "min": 313.0,
+        "median": 412.635,
+        "max": 2744.74
+      },
+      "watermark_samples": [
+        {
+          "frame": 1,
+          "playback_s": 0.0,
+          "watermark_time": "2026-08-30T13:00:04.61",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 31,
+          "playback_s": 1.0,
+          "watermark_time": "2026-08-30T13:02:23.68",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 61,
+          "playback_s": 2.0,
+          "watermark_time": "2026-08-30T13:04:28.32",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 91,
+          "playback_s": 3.0,
+          "watermark_time": "2026-08-30T13:06:32.69",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 121,
+          "playback_s": 4.0,
+          "watermark_time": "2026-08-30T13:09:26.67",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 151,
+          "playback_s": 5.0,
+          "watermark_time": "2026-08-30T13:11:31.06",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 181,
+          "playback_s": 6.0,
+          "watermark_time": "2026-08-30T13:13:35.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 211,
+          "playback_s": 7.0,
+          "watermark_time": "2026-08-30T13:15:39.50",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 241,
+          "playback_s": 8.0,
+          "watermark_time": "2026-08-30T13:18:28.81",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 271,
+          "playback_s": 9.0,
+          "watermark_time": "2026-08-30T13:21:53.31",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 287,
+          "playback_s": 9.533333,
+          "watermark_time": "2026-08-30T13:23:08.31",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 288,
+          "playback_s": 9.566667,
+          "watermark_time": "2026-08-30T13:23:08.31",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 301,
+          "playback_s": 10.0,
+          "watermark_time": "2026-08-30T13:24:28.83",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 331,
+          "playback_s": 11.0,
+          "watermark_time": "2026-08-30T13:26:48.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 361,
+          "playback_s": 12.0,
+          "watermark_time": "2026-08-30T13:29:07.55",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 391,
+          "playback_s": 13.0,
+          "watermark_time": "2026-08-30T13:31:00.08",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 421,
+          "playback_s": 14.0,
+          "watermark_time": "2026-08-30T13:33:04.23",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 451,
+          "playback_s": 15.0,
+          "watermark_time": "2026-08-30T13:35:38.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 481,
+          "playback_s": 16.0,
+          "watermark_time": "2026-08-30T13:38:31.74",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 511,
+          "playback_s": 17.0,
+          "watermark_time": "2026-08-30T13:40:36.08",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 541,
+          "playback_s": 18.0,
+          "watermark_time": "2026-08-30T13:42:40.36",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 571,
+          "playback_s": 19.0,
+          "watermark_time": "2026-08-30T13:44:29.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 601,
+          "playback_s": 20.0,
+          "watermark_time": "2026-08-30T13:47:04.26",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 631,
+          "playback_s": 21.0,
+          "watermark_time": "2026-08-30T13:49:08.37",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 661,
+          "playback_s": 22.0,
+          "watermark_time": "2026-08-30T13:51:12.92",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 691,
+          "playback_s": 23.0,
+          "watermark_time": "2026-08-30T13:53:02.10",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 721,
+          "playback_s": 24.0,
+          "watermark_time": "2026-08-30T13:55:21.09",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 751,
+          "playback_s": 25.0,
+          "watermark_time": "2026-08-30T13:57:10.18",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 781,
+          "playback_s": 26.0,
+          "watermark_time": "2026-08-30T13:59:14.07",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 803,
+          "playback_s": 26.733333,
+          "watermark_time": "2026-08-30T14:04:07.13",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 804,
+          "playback_s": 26.766667,
+          "watermark_time": "2026-08-30T14:17:38.56",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 811,
+          "playback_s": 27.0,
+          "watermark_time": "2026-08-30T14:18:23.58",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 841,
+          "playback_s": 28.0,
+          "watermark_time": "2026-08-30T14:38:45.06",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 871,
+          "playback_s": 29.0,
+          "watermark_time": "2026-08-30T14:44:58.81",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 901,
+          "playback_s": 30.0,
+          "watermark_time": "2026-08-30T14:48:03.57",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 931,
+          "playback_s": 31.0,
+          "watermark_time": "2026-08-30T14:49:52.77",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 961,
+          "playback_s": 32.0,
+          "watermark_time": "2026-08-30T14:51:56.68",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 991,
+          "playback_s": 33.0,
+          "watermark_time": "2026-08-30T14:54:51.09",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1021,
+          "playback_s": 34.0,
+          "watermark_time": "2026-08-30T14:56:55.25",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1051,
+          "playback_s": 35.0,
+          "watermark_time": "2026-08-30T14:58:59.71",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1081,
+          "playback_s": 36.0,
+          "watermark_time": "2026-08-30T15:01:51.48",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1111,
+          "playback_s": 37.0,
+          "watermark_time": "2026-08-30T15:03:40.94",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1141,
+          "playback_s": 38.0,
+          "watermark_time": "2026-08-30T15:05:30.54",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1171,
+          "playback_s": 39.0,
+          "watermark_time": "2026-08-30T15:07:35.71",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1201,
+          "playback_s": 40.0,
+          "watermark_time": "2026-08-30T15:09:40.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1231,
+          "playback_s": 41.0,
+          "watermark_time": "2026-08-30T15:12:14.35",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1261,
+          "playback_s": 42.0,
+          "watermark_time": "2026-08-30T15:14:18.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1291,
+          "playback_s": 43.0,
+          "watermark_time": "2026-08-30T15:16:38.85",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1321,
+          "playback_s": 44.0,
+          "watermark_time": "2026-08-30T15:18:46.67",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1351,
+          "playback_s": 45.0,
+          "watermark_time": "2026-08-30T15:20:50.58",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1381,
+          "playback_s": 46.0,
+          "watermark_time": "2026-08-30T15:23:25.41",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1411,
+          "playback_s": 47.0,
+          "watermark_time": "2026-08-30T15:26:18.89",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1441,
+          "playback_s": 48.0,
+          "watermark_time": "2026-08-30T15:28:38.30",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1471,
+          "playback_s": 49.0,
+          "watermark_time": "2026-08-30T15:31:28.18",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1501,
+          "playback_s": 50.0,
+          "watermark_time": "2026-08-30T15:33:17.32",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1531,
+          "playback_s": 51.0,
+          "watermark_time": "2026-08-30T15:34:51.85",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1561,
+          "playback_s": 52.0,
+          "watermark_time": "2026-08-30T15:36:41.18",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1591,
+          "playback_s": 53.0,
+          "watermark_time": "2026-08-30T15:39:00.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1621,
+          "playback_s": 54.0,
+          "watermark_time": "2026-08-30T15:41:20.55",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1651,
+          "playback_s": 55.0,
+          "watermark_time": "2026-08-30T15:43:40.13",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1681,
+          "playback_s": 56.0,
+          "watermark_time": "2026-08-30T15:46:29.69",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1711,
+          "playback_s": 57.0,
+          "watermark_time": "2026-08-30T15:48:34.33",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1741,
+          "playback_s": 58.0,
+          "watermark_time": "2026-08-30T15:50:58.46",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1771,
+          "playback_s": 59.0,
+          "watermark_time": "2026-08-30T15:53:02.99",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1801,
+          "playback_s": 60.0,
+          "watermark_time": "2026-08-30T15:55:07.56",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1831,
+          "playback_s": 61.0,
+          "watermark_time": "2026-08-30T15:57:27.19",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1861,
+          "playback_s": 62.0,
+          "watermark_time": "2026-08-30T16:00:02.37",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1863,
+          "playback_s": 62.066667,
+          "watermark_time": "2026-08-30T16:00:02.37",
+          "benchmark_anchor": false
+        }
+      ]
+    },
+    "Fire2": {
+      "decoded_frames": 1183,
+      "playback_fps": 30.0,
+      "last_frame_playback_s": 39.4,
+      "benchmark_anchors": 40,
+      "watermark": "visible_date_and_clock",
+      "capture_speed": "time_lapse_nonuniform",
+      "watermark_span_s": 11920.72,
+      "adjacent_anchor_watermark_gap_s": {
+        "min": 247.34,
+        "median": 294.41,
+        "max": 371.6
+      },
+      "four_full_anchor_watermark_span_s": {
+        "min": 860.44,
+        "median": 895.14,
+        "max": 969.36
+      },
+      "watermark_samples": [
+        {
+          "frame": 1,
+          "playback_s": 0.0,
+          "watermark_time": "2025-08-27T10:30:12.89",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 31,
+          "playback_s": 1.0,
+          "watermark_time": "2025-08-27T10:36:24.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 61,
+          "playback_s": 2.0,
+          "watermark_time": "2025-08-27T10:41:41.59",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 91,
+          "playback_s": 3.0,
+          "watermark_time": "2025-08-27T10:46:22.25",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 121,
+          "playback_s": 4.0,
+          "watermark_time": "2025-08-27T10:51:53.14",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 151,
+          "playback_s": 5.0,
+          "watermark_time": "2025-08-27T10:56:33.45",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 181,
+          "playback_s": 6.0,
+          "watermark_time": "2025-08-27T11:01:27.86",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 211,
+          "playback_s": 7.0,
+          "watermark_time": "2025-08-27T11:06:44.24",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 241,
+          "playback_s": 8.0,
+          "watermark_time": "2025-08-27T11:11:25.92",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 271,
+          "playback_s": 9.0,
+          "watermark_time": "2025-08-27T11:16:57.46",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 301,
+          "playback_s": 10.0,
+          "watermark_time": "2025-08-27T11:21:38.74",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 331,
+          "playback_s": 11.0,
+          "watermark_time": "2025-08-27T11:26:32.48",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 361,
+          "playback_s": 12.0,
+          "watermark_time": "2025-08-27T11:31:49.91",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 391,
+          "playback_s": 13.0,
+          "watermark_time": "2025-08-27T11:36:30.03",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 421,
+          "playback_s": 14.0,
+          "watermark_time": "2025-08-27T11:42:05.31",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 451,
+          "playback_s": 15.0,
+          "watermark_time": "2025-08-27T11:46:47.21",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 481,
+          "playback_s": 16.0,
+          "watermark_time": "2025-08-27T11:51:44.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 511,
+          "playback_s": 17.0,
+          "watermark_time": "2025-08-27T11:56:59.69",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 541,
+          "playback_s": 18.0,
+          "watermark_time": "2025-08-27T12:01:39.85",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 571,
+          "playback_s": 19.0,
+          "watermark_time": "2025-08-27T12:07:09.57",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 601,
+          "playback_s": 20.0,
+          "watermark_time": "2025-08-27T12:11:51.54",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 631,
+          "playback_s": 21.0,
+          "watermark_time": "2025-08-27T12:16:47.21",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 661,
+          "playback_s": 22.0,
+          "watermark_time": "2025-08-27T12:22:04.64",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 691,
+          "playback_s": 23.0,
+          "watermark_time": "2025-08-27T12:26:11.98",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 721,
+          "playback_s": 24.0,
+          "watermark_time": "2025-08-27T12:31:43.62",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 751,
+          "playback_s": 25.0,
+          "watermark_time": "2025-08-27T12:36:25.12",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 781,
+          "playback_s": 26.0,
+          "watermark_time": "2025-08-27T12:41:54.02",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 811,
+          "playback_s": 27.0,
+          "watermark_time": "2025-08-27T12:46:36.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 841,
+          "playback_s": 28.0,
+          "watermark_time": "2025-08-27T12:51:17.06",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 871,
+          "playback_s": 29.0,
+          "watermark_time": "2025-08-27T12:56:50.41",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 901,
+          "playback_s": 30.0,
+          "watermark_time": "2025-08-27T13:01:33.97",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 931,
+          "playback_s": 31.0,
+          "watermark_time": "2025-08-27T13:07:03.92",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 961,
+          "playback_s": 32.0,
+          "watermark_time": "2025-08-27T13:11:46.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 991,
+          "playback_s": 33.0,
+          "watermark_time": "2025-08-27T13:16:27.02",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1021,
+          "playback_s": 34.0,
+          "watermark_time": "2025-08-27T13:22:01.14",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1051,
+          "playback_s": 35.0,
+          "watermark_time": "2025-08-27T13:26:41.84",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1081,
+          "playback_s": 36.0,
+          "watermark_time": "2025-08-27T13:32:13.60",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1111,
+          "playback_s": 37.0,
+          "watermark_time": "2025-08-27T13:36:53.12",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1141,
+          "playback_s": 38.0,
+          "watermark_time": "2025-08-27T13:41:33.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1171,
+          "playback_s": 39.0,
+          "watermark_time": "2025-08-27T13:47:03.66",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1183,
+          "playback_s": 39.4,
+          "watermark_time": "2025-08-27T13:48:53.61",
+          "benchmark_anchor": false
+        }
+      ]
+    },
+    "Fire5": {
+      "decoded_frames": 299,
+      "playback_fps": 30.0,
+      "last_frame_playback_s": 9.933333,
+      "benchmark_anchors": 10,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "Fire7": {
+      "decoded_frames": 1947,
+      "playback_fps": 30.0,
+      "last_frame_playback_s": 64.866667,
+      "benchmark_anchors": 65,
+      "watermark": "visible_date_and_clock",
+      "capture_speed": "time_lapse_nonuniform",
+      "watermark_span_s": 17764.64,
+      "adjacent_anchor_watermark_gap_s": {
+        "min": 69.91,
+        "median": 291.48,
+        "max": 330.06
+      },
+      "four_full_anchor_watermark_span_s": {
+        "min": 215.0,
+        "median": 885.455,
+        "max": 922.96
+      },
+      "watermark_samples": [
+        {
+          "frame": 1,
+          "playback_s": 0.0,
+          "watermark_time": "2025-06-29T15:48:19.21",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 31,
+          "playback_s": 1.0,
+          "watermark_time": "2025-06-29T15:49:39.22",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 61,
+          "playback_s": 2.0,
+          "watermark_time": "2025-06-29T15:50:49.43",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 91,
+          "playback_s": 3.0,
+          "watermark_time": "2025-06-29T15:52:04.31",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 121,
+          "playback_s": 4.0,
+          "watermark_time": "2025-06-29T15:53:14.22",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 151,
+          "playback_s": 5.0,
+          "watermark_time": "2025-06-29T15:56:58.65",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 181,
+          "playback_s": 6.0,
+          "watermark_time": "2025-06-29T15:59:03.18",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 211,
+          "playback_s": 7.0,
+          "watermark_time": "2025-06-29T16:00:57.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 241,
+          "playback_s": 8.0,
+          "watermark_time": "2025-06-29T16:02:55.76",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 271,
+          "playback_s": 9.0,
+          "watermark_time": "2025-06-29T16:06:54.22",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 301,
+          "playback_s": 10.0,
+          "watermark_time": "2025-06-29T16:11:47.36",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 331,
+          "playback_s": 11.0,
+          "watermark_time": "2025-06-29T16:16:59.99",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 361,
+          "playback_s": 12.0,
+          "watermark_time": "2025-06-29T16:21:37.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 391,
+          "playback_s": 13.0,
+          "watermark_time": "2025-06-29T16:27:04.25",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 421,
+          "playback_s": 14.0,
+          "watermark_time": "2025-06-29T16:31:41.89",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 451,
+          "playback_s": 15.0,
+          "watermark_time": "2025-06-29T16:36:35.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 481,
+          "playback_s": 16.0,
+          "watermark_time": "2025-06-29T16:41:48.08",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 511,
+          "playback_s": 17.0,
+          "watermark_time": "2025-06-29T16:46:28.39",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 541,
+          "playback_s": 18.0,
+          "watermark_time": "2025-06-29T16:51:56.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 571,
+          "playback_s": 19.0,
+          "watermark_time": "2025-06-29T16:56:34.04",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 601,
+          "playback_s": 20.0,
+          "watermark_time": "2025-06-29T17:01:26.64",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 631,
+          "playback_s": 21.0,
+          "watermark_time": "2025-06-29T17:06:41.23",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 661,
+          "playback_s": 22.0,
+          "watermark_time": "2025-06-29T17:11:19.52",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 691,
+          "playback_s": 23.0,
+          "watermark_time": "2025-06-29T17:16:49.38",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 721,
+          "playback_s": 24.0,
+          "watermark_time": "2025-06-29T17:21:26.86",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 751,
+          "playback_s": 25.0,
+          "watermark_time": "2025-06-29T17:26:20.11",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 781,
+          "playback_s": 26.0,
+          "watermark_time": "2025-06-29T17:31:33.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 811,
+          "playback_s": 27.0,
+          "watermark_time": "2025-06-29T17:36:10.84",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 841,
+          "playback_s": 28.0,
+          "watermark_time": "2025-06-29T17:41:39.35",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 871,
+          "playback_s": 29.0,
+          "watermark_time": "2025-06-29T17:46:18.75",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 901,
+          "playback_s": 30.0,
+          "watermark_time": "2025-06-29T17:51:12.99",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 931,
+          "playback_s": 31.0,
+          "watermark_time": "2025-06-29T17:56:24.80",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 961,
+          "playback_s": 32.0,
+          "watermark_time": "2025-06-29T18:01:02.26",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 991,
+          "playback_s": 33.0,
+          "watermark_time": "2025-06-29T18:06:29.59",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1021,
+          "playback_s": 34.0,
+          "watermark_time": "2025-06-29T18:11:07.06",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1051,
+          "playback_s": 35.0,
+          "watermark_time": "2025-06-29T18:16:01.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1081,
+          "playback_s": 36.0,
+          "watermark_time": "2025-06-29T18:21:16.01",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1111,
+          "playback_s": 37.0,
+          "watermark_time": "2025-06-29T18:25:53.76",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1141,
+          "playback_s": 38.0,
+          "watermark_time": "2025-06-29T18:31:20.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1171,
+          "playback_s": 39.0,
+          "watermark_time": "2025-06-29T18:35:57.65",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1201,
+          "playback_s": 40.0,
+          "watermark_time": "2025-06-29T18:40:54.56",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1231,
+          "playback_s": 41.0,
+          "watermark_time": "2025-06-29T18:46:12.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1261,
+          "playback_s": 42.0,
+          "watermark_time": "2025-06-29T18:50:50.73",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1291,
+          "playback_s": 43.0,
+          "watermark_time": "2025-06-29T18:56:17.52",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1321,
+          "playback_s": 44.0,
+          "watermark_time": "2025-06-29T19:00:55.53",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1351,
+          "playback_s": 45.0,
+          "watermark_time": "2025-06-29T19:05:50.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1381,
+          "playback_s": 46.0,
+          "watermark_time": "2025-06-29T19:11:01.68",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1411,
+          "playback_s": 47.0,
+          "watermark_time": "2025-06-29T19:15:39.36",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1441,
+          "playback_s": 48.0,
+          "watermark_time": "2025-06-29T19:21:04.45",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1471,
+          "playback_s": 49.0,
+          "watermark_time": "2025-06-29T19:25:41.66",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1501,
+          "playback_s": 50.0,
+          "watermark_time": "2025-06-29T19:30:34.08",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1531,
+          "playback_s": 51.0,
+          "watermark_time": "2025-06-29T19:35:46.26",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1561,
+          "playback_s": 52.0,
+          "watermark_time": "2025-06-29T19:40:25.76",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1591,
+          "playback_s": 53.0,
+          "watermark_time": "2025-06-29T19:45:51.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1621,
+          "playback_s": 54.0,
+          "watermark_time": "2025-06-29T19:50:28.42",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1651,
+          "playback_s": 55.0,
+          "watermark_time": "2025-06-29T19:55:26.29",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1652,
+          "playback_s": 55.033333,
+          "watermark_time": "2025-06-29T19:55:26.29",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1681,
+          "playback_s": 56.0,
+          "watermark_time": "2025-06-29T20:00:36.12",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1699,
+          "playback_s": 56.6,
+          "watermark_time": "2025-06-29T20:03:24.97",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1700,
+          "playback_s": 56.633333,
+          "watermark_time": "2025-06-29T20:03:24.97",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1711,
+          "playback_s": 57.0,
+          "watermark_time": "2025-06-29T20:05:12.89",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1741,
+          "playback_s": 58.0,
+          "watermark_time": "2025-06-29T20:10:36.84",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1751,
+          "playback_s": 58.333333,
+          "watermark_time": "2025-06-29T20:11:36.80",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1752,
+          "playback_s": 58.366667,
+          "watermark_time": "2025-06-29T20:11:51.84",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1771,
+          "playback_s": 59.0,
+          "watermark_time": "2025-06-29T20:15:12.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1801,
+          "playback_s": 60.0,
+          "watermark_time": "2025-06-29T20:20:02.69",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1802,
+          "playback_s": 60.033333,
+          "watermark_time": "2025-06-29T20:20:02.69",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1803,
+          "playback_s": 60.066667,
+          "watermark_time": "2025-06-29T20:20:02.69",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1831,
+          "playback_s": 61.0,
+          "watermark_time": "2025-06-29T20:25:11.44",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1845,
+          "playback_s": 61.466667,
+          "watermark_time": "2025-06-29T20:27:31.25",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1846,
+          "playback_s": 61.5,
+          "watermark_time": "2025-06-29T20:27:31.25",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1861,
+          "playback_s": 62.0,
+          "watermark_time": "2025-06-29T20:29:50.75",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1876,
+          "playback_s": 62.5,
+          "watermark_time": "2025-06-29T20:32:25.78",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1877,
+          "playback_s": 62.533333,
+          "watermark_time": "2025-06-29T20:32:25.78",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1891,
+          "playback_s": 63.0,
+          "watermark_time": "2025-06-29T20:35:20.81",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1921,
+          "playback_s": 64.0,
+          "watermark_time": "2025-06-29T20:40:00.87",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1947,
+          "playback_s": 64.866667,
+          "watermark_time": "2025-06-29T20:44:23.85",
+          "benchmark_anchor": false
+        }
+      ]
+    },
+    "Fire8": {
+      "decoded_frames": 2999,
+      "playback_fps": 30.0,
+      "last_frame_playback_s": 99.933333,
+      "benchmark_anchors": 100,
+      "watermark": "visible_date_and_clock",
+      "capture_speed": "time_lapse_nonuniform",
+      "watermark_span_s": 20546.09,
+      "adjacent_anchor_watermark_gap_s": {
+        "min": 161.81,
+        "median": 209.05,
+        "max": 225.66
+      },
+      "four_full_anchor_watermark_span_s": {
+        "min": 566.86,
+        "median": 615.09,
+        "max": 661.11
+      },
+      "watermark_samples": [
+        {
+          "frame": 1,
+          "playback_s": 0.0,
+          "watermark_time": "2025-06-29T15:09:41.42",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2,
+          "playback_s": 0.033333,
+          "watermark_time": "2025-06-29T15:09:41.42",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 3,
+          "playback_s": 0.066667,
+          "watermark_time": "2025-06-29T15:09:55.11",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 8,
+          "playback_s": 0.233333,
+          "watermark_time": "2025-06-29T15:10:00.31",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 9,
+          "playback_s": 0.266667,
+          "watermark_time": "2025-06-29T15:10:05.11",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 31,
+          "playback_s": 1.0,
+          "watermark_time": "2025-06-29T15:12:23.23",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 37,
+          "playback_s": 1.2,
+          "watermark_time": "2025-06-29T15:13:08.22",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 38,
+          "playback_s": 1.233333,
+          "watermark_time": "2025-06-29T15:13:08.22",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 48,
+          "playback_s": 1.566667,
+          "watermark_time": "2025-06-29T15:14:23.25",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 49,
+          "playback_s": 1.6,
+          "watermark_time": "2025-06-29T15:14:38.25",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 61,
+          "playback_s": 2.0,
+          "watermark_time": "2025-06-29T15:16:08.27",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 91,
+          "playback_s": 3.0,
+          "watermark_time": "2025-06-29T15:19:08.28",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 121,
+          "playback_s": 4.0,
+          "watermark_time": "2025-06-29T15:22:53.55",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 151,
+          "playback_s": 5.0,
+          "watermark_time": "2025-06-29T15:26:38.59",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 181,
+          "playback_s": 6.0,
+          "watermark_time": "2025-06-29T15:29:38.62",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 211,
+          "playback_s": 7.0,
+          "watermark_time": "2025-06-29T15:33:08.64",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 241,
+          "playback_s": 8.0,
+          "watermark_time": "2025-06-29T15:36:53.69",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 271,
+          "playback_s": 9.0,
+          "watermark_time": "2025-06-29T15:40:38.71",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 301,
+          "playback_s": 10.0,
+          "watermark_time": "2025-06-29T15:43:39.27",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 331,
+          "playback_s": 11.0,
+          "watermark_time": "2025-06-29T15:47:10.32",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 361,
+          "playback_s": 12.0,
+          "watermark_time": "2025-06-29T15:50:55.35",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 391,
+          "playback_s": 13.0,
+          "watermark_time": "2025-06-29T15:54:40.38",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 421,
+          "playback_s": 14.0,
+          "watermark_time": "2025-06-29T15:57:40.39",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 451,
+          "playback_s": 15.0,
+          "watermark_time": "2025-06-29T16:01:25.44",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 481,
+          "playback_s": 16.0,
+          "watermark_time": "2025-06-29T16:04:55.45",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 511,
+          "playback_s": 17.0,
+          "watermark_time": "2025-06-29T16:08:10.46",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 541,
+          "playback_s": 18.0,
+          "watermark_time": "2025-06-29T16:11:40.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 571,
+          "playback_s": 19.0,
+          "watermark_time": "2025-06-29T16:14:55.49",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 601,
+          "playback_s": 20.0,
+          "watermark_time": "2025-06-29T16:18:25.53",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 631,
+          "playback_s": 21.0,
+          "watermark_time": "2025-06-29T16:22:10.60",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 661,
+          "playback_s": 22.0,
+          "watermark_time": "2025-06-29T16:25:10.59",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 691,
+          "playback_s": 23.0,
+          "watermark_time": "2025-06-29T16:28:55.62",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 721,
+          "playback_s": 24.0,
+          "watermark_time": "2025-06-29T16:31:55.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 751,
+          "playback_s": 25.0,
+          "watermark_time": "2025-06-29T16:35:40.68",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 781,
+          "playback_s": 26.0,
+          "watermark_time": "2025-06-29T16:39:10.71",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 811,
+          "playback_s": 27.0,
+          "watermark_time": "2025-06-29T16:42:55.74",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 841,
+          "playback_s": 28.0,
+          "watermark_time": "2025-06-29T16:45:55.75",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 871,
+          "playback_s": 29.0,
+          "watermark_time": "2025-06-29T16:49:40.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 901,
+          "playback_s": 30.0,
+          "watermark_time": "2025-06-29T16:53:10.82",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 931,
+          "playback_s": 31.0,
+          "watermark_time": "2025-06-29T16:56:55.85",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 961,
+          "playback_s": 32.0,
+          "watermark_time": "2025-06-29T16:59:55.88",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 991,
+          "playback_s": 33.0,
+          "watermark_time": "2025-06-29T17:03:40.89",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1021,
+          "playback_s": 34.0,
+          "watermark_time": "2025-06-29T17:07:10.95",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1051,
+          "playback_s": 35.0,
+          "watermark_time": "2025-06-29T17:10:55.96",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1081,
+          "playback_s": 36.0,
+          "watermark_time": "2025-06-29T17:13:55.99",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1111,
+          "playback_s": 37.0,
+          "watermark_time": "2025-06-29T17:17:41.02",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1141,
+          "playback_s": 38.0,
+          "watermark_time": "2025-06-29T17:21:11.05",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1171,
+          "playback_s": 39.0,
+          "watermark_time": "2025-06-29T17:24:56.08",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1201,
+          "playback_s": 40.0,
+          "watermark_time": "2025-06-29T17:28:41.11",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1231,
+          "playback_s": 41.0,
+          "watermark_time": "2025-06-29T17:31:41.14",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1261,
+          "playback_s": 42.0,
+          "watermark_time": "2025-06-29T17:35:11.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1291,
+          "playback_s": 43.0,
+          "watermark_time": "2025-06-29T17:38:56.20",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1321,
+          "playback_s": 44.0,
+          "watermark_time": "2025-06-29T17:42:41.22",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1351,
+          "playback_s": 45.0,
+          "watermark_time": "2025-06-29T17:45:41.25",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1381,
+          "playback_s": 46.0,
+          "watermark_time": "2025-06-29T17:49:11.28",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1411,
+          "playback_s": 47.0,
+          "watermark_time": "2025-06-29T17:52:56.94",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1441,
+          "playback_s": 48.0,
+          "watermark_time": "2025-06-29T17:56:41.96",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1471,
+          "playback_s": 49.0,
+          "watermark_time": "2025-06-29T17:59:41.97",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1501,
+          "playback_s": 50.0,
+          "watermark_time": "2025-06-29T18:03:26.02",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1502,
+          "playback_s": 50.033333,
+          "watermark_time": "2025-06-29T18:03:26.02",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 1531,
+          "playback_s": 51.0,
+          "watermark_time": "2025-06-29T18:06:25.05",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1561,
+          "playback_s": 52.0,
+          "watermark_time": "2025-06-29T18:10:08.09",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1591,
+          "playback_s": 53.0,
+          "watermark_time": "2025-06-29T18:13:08.11",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1621,
+          "playback_s": 54.0,
+          "watermark_time": "2025-06-29T18:16:51.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1651,
+          "playback_s": 55.0,
+          "watermark_time": "2025-06-29T18:20:20.20",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1681,
+          "playback_s": 56.0,
+          "watermark_time": "2025-06-29T18:23:35.20",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1711,
+          "playback_s": 57.0,
+          "watermark_time": "2025-06-29T18:27:03.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1741,
+          "playback_s": 58.0,
+          "watermark_time": "2025-06-29T18:30:17.66",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1771,
+          "playback_s": 59.0,
+          "watermark_time": "2025-06-29T18:33:45.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1801,
+          "playback_s": 60.0,
+          "watermark_time": "2025-06-29T18:36:59.72",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1831,
+          "playback_s": 61.0,
+          "watermark_time": "2025-06-29T18:40:27.77",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1861,
+          "playback_s": 62.0,
+          "watermark_time": "2025-06-29T18:43:41.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1891,
+          "playback_s": 63.0,
+          "watermark_time": "2025-06-29T18:47:09.84",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1921,
+          "playback_s": 64.0,
+          "watermark_time": "2025-06-29T18:50:23.87",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1951,
+          "playback_s": 65.0,
+          "watermark_time": "2025-06-29T18:53:51.91",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 1981,
+          "playback_s": 66.0,
+          "watermark_time": "2025-06-29T18:57:05.93",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2011,
+          "playback_s": 67.0,
+          "watermark_time": "2025-06-29T19:00:33.97",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2041,
+          "playback_s": 68.0,
+          "watermark_time": "2025-06-29T19:03:47.99",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2071,
+          "playback_s": 69.0,
+          "watermark_time": "2025-06-29T19:07:16.04",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2101,
+          "playback_s": 70.0,
+          "watermark_time": "2025-06-29T19:10:30.06",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2131,
+          "playback_s": 71.0,
+          "watermark_time": "2025-06-29T19:13:58.10",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2161,
+          "playback_s": 72.0,
+          "watermark_time": "2025-06-29T19:17:42.14",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2191,
+          "playback_s": 73.0,
+          "watermark_time": "2025-06-29T19:20:41.15",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2220,
+          "playback_s": 73.966667,
+          "watermark_time": "2025-06-29T19:24:11.18",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 2221,
+          "playback_s": 74.0,
+          "watermark_time": "2025-06-29T19:24:26.18",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2251,
+          "playback_s": 75.0,
+          "watermark_time": "2025-06-29T19:27:25.20",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2281,
+          "playback_s": 76.0,
+          "watermark_time": "2025-06-29T19:31:07.24",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2311,
+          "playback_s": 77.0,
+          "watermark_time": "2025-06-29T19:34:05.27",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2341,
+          "playback_s": 78.0,
+          "watermark_time": "2025-06-29T19:37:47.31",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2371,
+          "playback_s": 79.0,
+          "watermark_time": "2025-06-29T19:40:46.34",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2401,
+          "playback_s": 80.0,
+          "watermark_time": "2025-06-29T19:44:29.37",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2431,
+          "playback_s": 81.0,
+          "watermark_time": "2025-06-29T19:47:28.39",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2461,
+          "playback_s": 82.0,
+          "watermark_time": "2025-06-29T19:51:11.44",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2491,
+          "playback_s": 83.0,
+          "watermark_time": "2025-06-29T19:54:10.46",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2521,
+          "playback_s": 84.0,
+          "watermark_time": "2025-06-29T19:57:53.50",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2551,
+          "playback_s": 85.0,
+          "watermark_time": "2025-06-29T20:01:07.53",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2581,
+          "playback_s": 86.0,
+          "watermark_time": "2025-06-29T20:04:35.57",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2611,
+          "playback_s": 87.0,
+          "watermark_time": "2025-06-29T20:07:34.59",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2641,
+          "playback_s": 88.0,
+          "watermark_time": "2025-06-29T20:11:17.63",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2671,
+          "playback_s": 89.0,
+          "watermark_time": "2025-06-29T20:14:31.66",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2701,
+          "playback_s": 90.0,
+          "watermark_time": "2025-06-29T20:17:59.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2731,
+          "playback_s": 91.0,
+          "watermark_time": "2025-06-29T20:20:58.72",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2733,
+          "playback_s": 91.066667,
+          "watermark_time": "2025-06-29T20:21:13.73",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 2734,
+          "playback_s": 91.1,
+          "watermark_time": "2025-06-29T20:21:57.75",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 2761,
+          "playback_s": 92.0,
+          "watermark_time": "2025-06-29T20:24:41.77",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2791,
+          "playback_s": 93.0,
+          "watermark_time": "2025-06-29T20:27:55.79",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2821,
+          "playback_s": 94.0,
+          "watermark_time": "2025-06-29T20:31:23.83",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2849,
+          "playback_s": 94.933333,
+          "watermark_time": "2025-06-29T20:34:22.87",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 2850,
+          "playback_s": 94.966667,
+          "watermark_time": "2025-06-29T20:34:22.87",
+          "benchmark_anchor": false
+        },
+        {
+          "frame": 2851,
+          "playback_s": 95.0,
+          "watermark_time": "2025-06-29T20:34:37.86",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2881,
+          "playback_s": 96.0,
+          "watermark_time": "2025-06-29T20:38:07.19",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2911,
+          "playback_s": 97.0,
+          "watermark_time": "2025-06-29T20:41:52.70",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2941,
+          "playback_s": 98.0,
+          "watermark_time": "2025-06-29T20:44:52.64",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2971,
+          "playback_s": 99.0,
+          "watermark_time": "2025-06-29T20:48:37.54",
+          "benchmark_anchor": true
+        },
+        {
+          "frame": 2999,
+          "playback_s": 99.933333,
+          "watermark_time": "2025-06-29T20:52:07.51",
+          "benchmark_anchor": false
+        }
+      ]
+    },
+    "fire18": {
+      "decoded_frames": 606,
+      "playback_fps": 10.0,
+      "last_frame_playback_s": 60.5,
+      "benchmark_anchors": 61,
+      "watermark": "frame_counter_and_fps_only",
+      "capture_speed": "unverified"
+    },
+    "fire20": {
+      "decoded_frames": 5960,
+      "playback_fps": 9.0,
+      "last_frame_playback_s": 662.111111,
+      "benchmark_anchors": 663,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "fire21": {
+      "decoded_frames": 83,
+      "playback_fps": 10.0,
+      "last_frame_playback_s": 8.2,
+      "benchmark_anchors": 9,
+      "watermark": "frame_counter_and_fps_only",
+      "capture_speed": "unverified"
+    },
+    "fire22": {
+      "decoded_frames": 7706,
+      "playback_fps": 25.0,
+      "last_frame_playback_s": 308.2,
+      "benchmark_anchors": 309,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "fire23": {
+      "decoded_frames": 6103,
+      "playback_fps": 7.0,
+      "last_frame_playback_s": 871.714286,
+      "benchmark_anchors": 872,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "fire25": {
+      "decoded_frames": 141,
+      "playback_fps": 10.0,
+      "last_frame_playback_s": 14.0,
+      "benchmark_anchors": 15,
+      "watermark": "frame_counter_and_fps_only",
+      "capture_speed": "unverified"
+    },
+    "fire26": {
+      "decoded_frames": 851,
+      "playback_fps": 7.0,
+      "last_frame_playback_s": 121.428571,
+      "benchmark_anchors": 122,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "fire28": {
+      "decoded_frames": 6046,
+      "playback_fps": 25.0,
+      "last_frame_playback_s": 241.8,
+      "benchmark_anchors": 242,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    },
+    "fire29": {
+      "decoded_frames": 609,
+      "playback_fps": 10.0,
+      "last_frame_playback_s": 60.8,
+      "benchmark_anchors": 61,
+      "watermark": "no_readable_capture_clock_in_reviewed_frames",
+      "capture_speed": "unverified"
+    }
+  }
+}

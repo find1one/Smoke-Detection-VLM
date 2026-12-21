@@ -1,0 +1,17 @@
+{
+  "video_id": "Fire8",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 1920,
+  "height": 1080,
+  "frames": 2999,
+  "fps": 30.0,
+  "lag_frames": 90,
+  "seconds": {
+    "decode_gray_blur": 37.69091080117505,
+    "diff1": 14.666084200667683,
+    "diff3s": 30.76465580164222,
+    "mog2": 87.7563251000829
+  },
+  "elapsed_s": 171.41516289999709
+}

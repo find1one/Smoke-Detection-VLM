@@ -1,0 +1,110 @@
+{
+  "gt_sha256": "530d239f922d839fd8fbea5e708ac9503e4f9436afdfacf389ecad7a6ac06d60",
+  "prompts": {
+    "original": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\union14_full\\predictions.csv",
+          "sha256": "43f9866c16b87566966efad1f502442273d6df9a4b91cb29fa74405166d904c9",
+          "kept": 2547,
+          "outside_frozen_table": 85,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "independent": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_independent_last_frame\\predictions.csv",
+          "sha256": "435535de01792059f2239d95335cb66d7aeb68267404cd5331bb99f005722435",
+          "kept": 2547,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "v2-A": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\v2-A\\predictions.csv",
+          "sha256": "5ac800fb641a6482ab5df7097207a4ee5c52833243678058b1a758c59b216f2c",
+          "kept": 870,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        },
+        {
+          "path": "./026FW\\毕设\\毕设\\实验\\prompt_rescore_v5\\backfill\\v2-A.csv",
+          "sha256": "6c7c331db87056d681ace2d6f08eb25f863c7c75f751c7301988c0a9a51e3a8a",
+          "kept": 1677,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "v2-B": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\v2-B\\predictions.csv",
+          "sha256": "d2e973c6d5c924f1d102a494f59dd1b0317ee467c16c87a29ae287d4e0b5e599",
+          "kept": 870,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        },
+        {
+          "path": "./026FW\\毕设\\毕设\\实验\\prompt_rescore_v5\\backfill\\v2-B.csv",
+          "sha256": "6d54b5d7f8c01c4f312411b250bf2e3b0774520ee1e21540901a843699e292b4",
+          "kept": 1677,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "v2-C": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\v2-C\\predictions.csv",
+          "sha256": "1c7f0ed0b667a5dbb18f696f577aa0f3e684db4ae3c874389494f84b576fa08d",
+          "kept": 870,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        },
+        {
+          "path": "./026FW\\毕设\\毕设\\实验\\prompt_rescore_v5\\backfill\\v2-C.csv",
+          "sha256": "4ba67a582422c8963d75e6a703646bbe4f4a09d5353e2b4a3b875f41c320ffb4",
+          "kept": 1677,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "v3": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\V3\\predictions.csv",
+          "sha256": "eda4751aade1d3e6300e5b8542fde4dbd261d4043e1ac9c3948acb2c53e8f050",
+          "kept": 2547,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    }
+  }
+}

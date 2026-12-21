@@ -1,0 +1,17 @@
+{
+  "video_id": "fire23",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 720,
+  "height": 576,
+  "frames": 6103,
+  "fps": 7.0,
+  "lag_frames": 21,
+  "seconds": {
+    "decode_gray_blur": 11.665353098826017,
+    "diff1": 6.269630900816992,
+    "diff3s": 8.787749101233203,
+    "mog2": 24.25862739927834
+  },
+  "elapsed_s": 51.248352799972054
+}

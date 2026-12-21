@@ -1,0 +1,17 @@
+{
+  "video_id": "Fire7",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 1920,
+  "height": 1080,
+  "frames": 1947,
+  "fps": 30.0,
+  "lag_frames": 90,
+  "seconds": {
+    "decode_gray_blur": 25.590444101486355,
+    "diff1": 11.962595399178099,
+    "diff3s": 21.748457001463976,
+    "mog2": 57.86281339946436
+  },
+  "elapsed_s": 117.44176670000888
+}

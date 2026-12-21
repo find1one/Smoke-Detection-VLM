@@ -1,0 +1,27 @@
+{
+  "gt_sha256": "530d239f922d839fd8fbea5e708ac9503e4f9436afdfacf389ecad7a6ac06d60",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.17.0",
+  "qwen_vl_utils": "0.0.14",
+  "runs": {
+    "v2-A": {
+      "source_sha256": "5ac800fb641a6482ab5df7097207a4ee5c52833243678058b1a758c59b216f2c",
+      "prompt_sha256": "f6dafc9df0cbfbaecf7c8cf324705492ddf05e65acbcc1e9501e6e1cce7322c1",
+      "batch_size": 16,
+      "needed": 1677
+    },
+    "v2-B": {
+      "source_sha256": "d2e973c6d5c924f1d102a494f59dd1b0317ee467c16c87a29ae287d4e0b5e599",
+      "prompt_sha256": "52a714ec1839cc5df5757bb0f01fbcc5fabe1aaa1e44195936af7e09d7440f26",
+      "batch_size": 16,
+      "needed": 1677
+    },
+    "v2-C": {
+      "source_sha256": "1c7f0ed0b667a5dbb18f696f577aa0f3e684db4ae3c874389494f84b576fa08d",
+      "prompt_sha256": "a5375bcfe14571601fc9486f9bd9351e18b64fe7f0b3df7e9ae4daf14ff6af93",
+      "batch_size": 16,
+      "needed": 1677
+    }
+  }
+}

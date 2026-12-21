@@ -1,0 +1,125 @@
+{
+  "weights": "weights/best.pt",
+  "weights_sha256": "b91633799ceb052c814b4f8b77a37efc9a40f002d528df97d74463585fa4f28f",
+  "model_names": {
+    "0": "smoke",
+    "1": "fire"
+  },
+  "python": "3.11.15",
+  "python_executable": "./conda_envs\\ai-intern\\python.exe",
+  "ultralytics": "8.4.51",
+  "torch": "2.11.0+cu128",
+  "device": "0",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "postprocess_device": "cpu",
+  "float_precision": "fp32",
+  "image_size": 640,
+  "batch_size": 16,
+  "inference_confidence_floor": 0.05,
+  "frame_count": 35566,
+  "model_load_seconds": 0.1858853999983694,
+  "pipeline_seconds": 385.414404799998,
+  "pipeline_fps": 92.2798929076254,
+  "pipeline_scope": "Video decoding, preprocessing, model inference, postprocessing, CSV writing, and first-batch startup",
+  "model_forward_seconds": 104.32699050007795,
+  "model_forward_fps": 340.90890410543784,
+  "model_forward_scope": "Sum of Ultralytics inference-stage timings across all frames",
+  "videos": {
+    "Fire1": {
+      "filename": "Fire1.mp4",
+      "decoded_frames": 1863,
+      "container_frames": 1863.0,
+      "video_fps": 30.0,
+      "pipeline_seconds": 33.29079289999936,
+      "model_forward_seconds": 3.899119200028508
+    },
+    "Fire2": {
+      "filename": "Fire2.mp4",
+      "decoded_frames": 1183,
+      "container_frames": 1183.0,
+      "video_fps": 30.0,
+      "pipeline_seconds": 19.304497599998285,
+      "model_forward_seconds": 2.6639317999979526
+    },
+    "fire20": {
+      "filename": "fire20.avi",
+      "decoded_frames": 5960,
+      "container_frames": 5960.0,
+      "video_fps": 9.0,
+      "pipeline_seconds": 44.010190500001045,
+      "model_forward_seconds": 11.494618800021271
+    },
+    "fire22": {
+      "filename": "fire22.avi",
+      "decoded_frames": 7706,
+      "container_frames": 22520.0,
+      "video_fps": 25.0,
+      "pipeline_seconds": 55.12997209999958,
+      "model_forward_seconds": 14.109577799994444
+    },
+    "fire23": {
+      "filename": "fire23.avi",
+      "decoded_frames": 6103,
+      "container_frames": 6103.0,
+      "video_fps": 7.0,
+      "pipeline_seconds": 83.49986660000286,
+      "model_forward_seconds": 28.792639500003133
+    },
+    "fire26": {
+      "filename": "fire26.avi",
+      "decoded_frames": 851,
+      "container_frames": 851.0,
+      "video_fps": 7.0,
+      "pipeline_seconds": 12.022554600000149,
+      "model_forward_seconds": 4.191082000004827
+    },
+    "fire28": {
+      "filename": "fire28.avi",
+      "decoded_frames": 6046,
+      "container_frames": 6046.0,
+      "video_fps": 25.0,
+      "pipeline_seconds": 64.15371789999699,
+      "model_forward_seconds": 20.18206810000993
+    },
+    "fire29": {
+      "filename": "fire29.avi",
+      "decoded_frames": 609,
+      "container_frames": 609.0,
+      "video_fps": 10.0,
+      "pipeline_seconds": 8.266102699999465,
+      "model_forward_seconds": 2.6987676000026113
+    },
+    "Fire5": {
+      "filename": "Fire5.mp4",
+      "decoded_frames": 299,
+      "container_frames": 299.0,
+      "video_fps": 30.0,
+      "pipeline_seconds": 6.020009599997138,
+      "model_forward_seconds": 1.5537776999990451
+    },
+    "Fire7": {
+      "filename": "Fire7.mp4",
+      "decoded_frames": 1947,
+      "container_frames": 1947.0,
+      "video_fps": 30.0,
+      "pipeline_seconds": 23.1927947999975,
+      "model_forward_seconds": 5.325497800018643
+    },
+    "Fire8": {
+      "filename": "Fire8.mp4",
+      "decoded_frames": 2999,
+      "container_frames": 2999.0,
+      "video_fps": 30.0,
+      "pipeline_seconds": 36.5157958000018,
+      "model_forward_seconds": 9.415910199997594
+    }
+  },
+  "preflight_seconds": 27.82578000000285,
+  "total_elapsed_seconds": 429.1131691999981,
+  "scoring_thresholds": [
+    0.25,
+    0.5
+  ],
+  "sampled_frames": 2547,
+  "sampled_frames_with_different_dense_labels": 30
+}

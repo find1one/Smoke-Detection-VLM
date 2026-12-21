@@ -1,0 +1,16 @@
+﻿group,config,video_id,fps,start,end,send,first_tp,new_alarm,prior_false,active_before,extra_tp
+lapse4,full,Fire1,30.000000,290,1863,0,0,510,2,True,0
+lapse4,D,Fire1,30.000000,290,1863,0,0,510,2,True,0
+lapse4,R,Fire1,30.000000,290,1863,0,0,510,2,True,0
+lapse4,full,Fire8,30.000000,35,2490,0,31,31,0,False,0
+lapse4,D,Fire8,30.000000,35,2490,0,31,31,0,False,0
+lapse4,R,Fire8,30.000000,35,2490,0,31,31,0,False,0
+other7,full,fire20,9.000000,281,1837,0,231,231,0,False,0
+other7,D,fire20,9.000000,281,1837,30,231,231,0,False,0
+other7,R,fire20,9.000000,281,1837,30,231,231,0,False,0
+other7,full,fire23,7.000000,107,504,0,73,73,0,False,0
+other7,D,fire23,7.000000,107,504,66,77,77,0,False,4
+other7,R,fire23,7.000000,107,504,107,190,190,0,False,117
+other7,full,fire28,25.000000,781,5676,0,325,325,1,False,0
+other7,D,fire28,25.000000,781,5676,39,325,325,0,False,0
+other7,R,fire28,25.000000,781,5676,54,325,325,0,False,0

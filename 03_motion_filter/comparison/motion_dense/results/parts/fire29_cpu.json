@@ -1,0 +1,17 @@
+{
+  "video_id": "fire29",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 720,
+  "height": 576,
+  "frames": 609,
+  "fps": 10.0,
+  "lag_frames": 30,
+  "seconds": {
+    "decode_gray_blur": 1.163027199858334,
+    "diff1": 0.7748483002651483,
+    "diff3s": 0.9609595001093112,
+    "mog2": 3.071103799797129
+  },
+  "elapsed_s": 5.991055499995127
+}

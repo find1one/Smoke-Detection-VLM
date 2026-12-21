@@ -1,0 +1,33 @@
+{
+  "gt_sha256": "530d239f922d839fd8fbea5e708ac9503e4f9436afdfacf389ecad7a6ac06d60",
+  "prompts": {
+    "v3": {
+      "sources": [
+        {
+          "path": "./Qwen3-VL_fire_baseline_all14.2\\Qwen3-VL_fire_baseline_all14\\qwen_fire_baseline\\visible_v1_qwen\\prompt_ablation\\V3\\predictions.csv",
+          "sha256": "eda4751aade1d3e6300e5b8542fde4dbd261d4043e1ac9c3948acb2c53e8f050",
+          "kept": 2547,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    },
+    "v4": {
+      "sources": [
+        {
+          "path": "./026FW\\毕设\\毕设\\实验\\prompt_v4\\predictions.csv",
+          "sha256": "a9a1471ba0c91f50ff0ad110459c7a5fe129936bb3f1fbc18491d0804dbc810e",
+          "kept": 2547,
+          "outside_frozen_table": 0,
+          "unreadable": 0
+        }
+      ],
+      "covered": 2547,
+      "missing": [],
+      "unreadable_unresolved": []
+    }
+  }
+}

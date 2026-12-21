@@ -1,0 +1,87 @@
+{
+  "elapsed": 311.95851540000876,
+  "opencv": "4.10.0",
+  "numpy": "2.1.2",
+  "workers": 7,
+  "cv_threads": 1,
+  "levels": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    20
+  ],
+  "script": "a69c9154716ad26b5d5115a0b671af1a8916b2e0ac0472eacdf37c40cb7d9db6",
+  "baseline": "6574ef18ba26ac0f76e3fde5bea662a62a8c54512d6b01641820791539d54dc0",
+  "videos": [
+    {
+      "video_id": "Fire8",
+      "frames": 2999,
+      "elapsed": 311.63692170003196,
+      "lag": 600
+    },
+    {
+      "video_id": "Fire7",
+      "frames": 1947,
+      "elapsed": 216.81111250002868,
+      "lag": 600
+    },
+    {
+      "video_id": "Fire1",
+      "frames": 1863,
+      "elapsed": 196.2059482000186,
+      "lag": 600
+    },
+    {
+      "video_id": "fire23",
+      "frames": 6103,
+      "elapsed": 118.86861249996582,
+      "lag": 140
+    },
+    {
+      "video_id": "Fire2",
+      "frames": 1183,
+      "elapsed": 143.92796739999903,
+      "lag": 600
+    },
+    {
+      "video_id": "fire22",
+      "frames": 7706,
+      "elapsed": 48.67289450002136,
+      "lag": 500
+    },
+    {
+      "video_id": "Fire5",
+      "frames": 299,
+      "elapsed": 34.031153100018855,
+      "lag": 600
+    },
+    {
+      "video_id": "fire28",
+      "frames": 6046,
+      "elapsed": 26.782934400020167,
+      "lag": 500
+    },
+    {
+      "video_id": "fire20",
+      "frames": 5960,
+      "elapsed": 20.53664000000572,
+      "lag": 180
+    },
+    {
+      "video_id": "fire26",
+      "frames": 851,
+      "elapsed": 18.198768900008872,
+      "lag": 140
+    },
+    {
+      "video_id": "fire29",
+      "frames": 609,
+      "elapsed": 14.235332300013397,
+      "lag": 200
+    }
+  ]
+}

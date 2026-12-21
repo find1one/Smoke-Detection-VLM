@@ -1,0 +1,23 @@
+{
+  "revision": "de16c329e7e587633350bae44f33d229316d9e42",
+  "weight_sha256": "cd2c38cf21c139cf1f9fac45b4ccd6570b8cc3d8d4e5af21561e81c4e13ca565",
+  "gt_sha256": "4736dde0cbaac534c061ee1701d2f32d3a9523861e49bf6654023ee4c87876f9",
+  "frames": 130,
+  "frames_per_video": {
+    "Fire1": 12,
+    "Fire2": 12,
+    "fire20": 12,
+    "fire22": 12,
+    "fire23": 12,
+    "fire26": 12,
+    "fire28": 12,
+    "fire29": 12,
+    "Fire5": 10,
+    "Fire7": 12,
+    "Fire8": 12
+  },
+  "device": "CPU",
+  "threads": 8,
+  "run_seconds": 1350.8088903000025,
+  "preprocessing": "RGB, bilinear stretch 768x768, NCHW float32 [0,1]"
+}

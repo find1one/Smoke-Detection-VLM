@@ -1,0 +1,17 @@
+{
+  "video_id": "fire28",
+  "mode": "cpu",
+  "device": "CPU",
+  "width": 352,
+  "height": 288,
+  "frames": 6046,
+  "fps": 25.0,
+  "lag_frames": 75,
+  "seconds": {
+    "decode_gray_blur": 2.247227598913014,
+    "diff1": 0.4753815009025857,
+    "diff3s": 1.2561892987578176,
+    "mog2": 5.6957176006399095
+  },
+  "elapsed_s": 9.811701600032393
+}

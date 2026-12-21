@@ -1,0 +1,8 @@
+# Install a CUDA-compatible PyTorch build for your machine before this file.
+torch
+torchvision
+transformers>=4.57,<6
+accelerate
+qwen-vl-utils>=0.0.14
+opencv-python
+openpyxl

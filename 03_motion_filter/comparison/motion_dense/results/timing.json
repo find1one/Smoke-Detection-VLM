@@ -1,0 +1,386 @@
+{
+  "python": "3.11.0",
+  "opencv": "4.10.0",
+  "numpy": "2.1.2",
+  "cv_threads": 1,
+  "workers": 4,
+  "area": 0.0005,
+  "native_pixels": true,
+  "flow_args": [
+    3,
+    0.5,
+    false,
+    15,
+    3,
+    5,
+    1.2,
+    0
+  ],
+  "flow_threshold_px": 0.5,
+  "diff_threshold": 12,
+  "lag_playback_s": 3,
+  "mog_history_frames": 60,
+  "mog_var_threshold": 16,
+  "shadows": false,
+  "input_sha256": {
+    "gt_dense_draft.csv": "1f35395fa09b0cf0ee18ee11d42fb1aa49d553f67d0dde64c90b3017b06a8a17",
+    "gt_v6_from_dense.csv": "4736dde0cbaac534c061ee1701d2f32d3a9523861e49bf6654023ee4c87876f9",
+    "video_timing_audit.json": "00de76f06d8f6280f3e6953dd7e19a2bc29bfadf0a5f320f82b659e5cec8ca6d",
+    "run_dense.py": "1abf7447809c8f60c52f7b28e9559f5f87068d8c52c15949705d781d5a71f126"
+  },
+  "elapsed_s": 388.5547061000252,
+  "runs": [
+    {
+      "video_id": "Fire1",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1863,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 20.493300402420573,
+        "diff1": 7.789411699166521,
+        "diff3s": 19.343162500474136,
+        "mog2": 51.505222099483944
+      },
+      "elapsed_s": 99.62096410000231
+    },
+    {
+      "video_id": "Fire1",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1863,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 16.17810450127581,
+        "flow": 37.598596102616284
+      },
+      "elapsed_s": 53.87475090002408
+    },
+    {
+      "video_id": "Fire2",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1183,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 13.951676701253746,
+        "diff1": 7.689994099957403,
+        "diff3s": 13.624024100252427,
+        "mog2": 36.836397600825876
+      },
+      "elapsed_s": 72.32455260003917
+    },
+    {
+      "video_id": "Fire2",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1183,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 10.663633200048935,
+        "flow": 25.37353670131415
+      },
+      "elapsed_s": 36.10332160000689
+    },
+    {
+      "video_id": "Fire5",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 299,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 3.511206299881451,
+        "diff1": 2.9533998004626483,
+        "diff3s": 3.1418989999219775,
+        "mog2": 8.663240400666837
+      },
+      "elapsed_s": 18.3091781999683
+    },
+    {
+      "video_id": "Fire5",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 299,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 2.7999357000226155,
+        "flow": 6.757155800121836
+      },
+      "elapsed_s": 9.581247799971607
+    },
+    {
+      "video_id": "Fire7",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1947,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 25.590444101486355,
+        "diff1": 11.962595399178099,
+        "diff3s": 21.748457001463976,
+        "mog2": 57.86281339946436
+      },
+      "elapsed_s": 117.44176670000888
+    },
+    {
+      "video_id": "Fire7",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 1947,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 22.752532299782615,
+        "flow": 45.41224780026823
+      },
+      "elapsed_s": 68.2584993999917
+    },
+    {
+      "video_id": "Fire8",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 2999,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 37.69091080117505,
+        "diff1": 14.666084200667683,
+        "diff3s": 30.76465580164222,
+        "mog2": 87.7563251000829
+      },
+      "elapsed_s": 171.41516289999709
+    },
+    {
+      "video_id": "Fire8",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 1920,
+      "height": 1080,
+      "frames": 2999,
+      "fps": 30.0,
+      "lag_frames": 90,
+      "seconds": {
+        "decode_gray_blur": 38.896640401217155,
+        "flow": 75.45379039889667
+      },
+      "elapsed_s": 114.49913279997418
+    },
+    {
+      "video_id": "fire20",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 320,
+      "height": 240,
+      "frames": 5960,
+      "fps": 9.0,
+      "lag_frames": 27,
+      "seconds": {
+        "decode_gray_blur": 1.8613581000827253,
+        "diff1": 0.8672139018890448,
+        "diff3s": 1.3266323020798154,
+        "mog2": 5.028637398558203
+      },
+      "elapsed_s": 9.207877799984999
+    },
+    {
+      "video_id": "fire20",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 320,
+      "height": 240,
+      "frames": 5960,
+      "fps": 9.0,
+      "lag_frames": 27,
+      "seconds": {
+        "decode_gray_blur": 1.3182505955337547,
+        "flow": 9.812264496693388
+      },
+      "elapsed_s": 11.225328600034118
+    },
+    {
+      "video_id": "fire22",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 480,
+      "height": 272,
+      "frames": 7706,
+      "fps": 25.0,
+      "lag_frames": 75,
+      "seconds": {
+        "decode_gray_blur": 3.296476799529046,
+        "diff1": 0.8974230010062456,
+        "diff3s": 3.374029100232292,
+        "mog2": 10.179746494686697
+      },
+      "elapsed_s": 17.95409740001196
+    },
+    {
+      "video_id": "fire22",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 480,
+      "height": 272,
+      "frames": 7706,
+      "fps": 25.0,
+      "lag_frames": 75,
+      "seconds": {
+        "decode_gray_blur": 2.0926996993948705,
+        "flow": 23.13099139975384
+      },
+      "elapsed_s": 25.35191169998143
+    },
+    {
+      "video_id": "fire23",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 720,
+      "height": 576,
+      "frames": 6103,
+      "fps": 7.0,
+      "lag_frames": 21,
+      "seconds": {
+        "decode_gray_blur": 11.665353098826017,
+        "diff1": 6.269630900816992,
+        "diff3s": 8.787749101233203,
+        "mog2": 24.25862739927834
+      },
+      "elapsed_s": 51.248352799972054
+    },
+    {
+      "video_id": "fire23",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 720,
+      "height": 576,
+      "frames": 6103,
+      "fps": 7.0,
+      "lag_frames": 21,
+      "seconds": {
+        "decode_gray_blur": 8.163115698087495,
+        "flow": 36.02961830049753
+      },
+      "elapsed_s": 44.3201067999471
+    },
+    {
+      "video_id": "fire26",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 720,
+      "height": 576,
+      "frames": 851,
+      "fps": 7.0,
+      "lag_frames": 21,
+      "seconds": {
+        "decode_gray_blur": 1.703503999102395,
+        "diff1": 0.5633140008430928,
+        "diff3s": 1.2828495004214346,
+        "mog2": 3.351017899112776
+      },
+      "elapsed_s": 6.928682099969592
+    },
+    {
+      "video_id": "fire26",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 720,
+      "height": 576,
+      "frames": 851,
+      "fps": 7.0,
+      "lag_frames": 21,
+      "seconds": {
+        "decode_gray_blur": 1.162884499935899,
+        "flow": 4.842352699604817
+      },
+      "elapsed_s": 6.0231419000192545
+    },
+    {
+      "video_id": "fire28",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 352,
+      "height": 288,
+      "frames": 6046,
+      "fps": 25.0,
+      "lag_frames": 75,
+      "seconds": {
+        "decode_gray_blur": 2.247227598913014,
+        "diff1": 0.4753815009025857,
+        "diff3s": 1.2561892987578176,
+        "mog2": 5.6957176006399095
+      },
+      "elapsed_s": 9.811701600032393
+    },
+    {
+      "video_id": "fire28",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 352,
+      "height": 288,
+      "frames": 6046,
+      "fps": 25.0,
+      "lag_frames": 75,
+      "seconds": {
+        "decode_gray_blur": 1.5492564972373657,
+        "flow": 12.48417780076852
+      },
+      "elapsed_s": 14.131109600013588
+    },
+    {
+      "video_id": "fire29",
+      "mode": "cpu",
+      "device": "CPU",
+      "width": 720,
+      "height": 576,
+      "frames": 609,
+      "fps": 10.0,
+      "lag_frames": 30,
+      "seconds": {
+        "decode_gray_blur": 1.163027199858334,
+        "diff1": 0.7748483002651483,
+        "diff3s": 0.9609595001093112,
+        "mog2": 3.071103799797129
+      },
+      "elapsed_s": 5.991055499995127
+    },
+    {
+      "video_id": "fire29",
+      "mode": "flow",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "width": 720,
+      "height": 576,
+      "frames": 609,
+      "fps": 10.0,
+      "lag_frames": 30,
+      "seconds": {
+        "decode_gray_blur": 0.7754902997985482,
+        "flow": 3.638038299861364
+      },
+      "elapsed_s": 4.426566300040577
+    }
+  ]
+}
