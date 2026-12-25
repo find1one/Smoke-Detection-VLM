@@ -1,0 +1,11 @@
+﻿video_id,method,first_id,end_id,fps,first_sent_id,missed_interval,delay_frames,delay_play_s,first_second_sent,first_5s_sent,baseline_first_match,Qwen_first_tp_delay_frames,Qwen_missed_interval,YOLO_first_tp_delay_frames,YOLO_missed_interval
+Fire1,M0,290,1863,30.0,348,0,58,1.933333,0,10,1,58,0,58,0
+Fire1,M1,290,1863,30.0,348,0,58,1.933333,0,10,,58,0,58,0
+Fire8,M0,35,2490,30.0,71,0,36,1.2,0,12,1,36,0,36,0
+Fire8,M1,35,2490,30.0,75,0,40,1.333333,0,11,,40,0,40,0
+fire20,M0,281,1837,9.0,311,0,30,3.333333,0,4,1,169,0,326,0
+fire20,M1,281,1837,9.0,311,0,30,3.333333,0,4,,493,0,752,0
+fire23,M0,107,504,7.0,,1,,,0,0,1,,1,,1
+fire23,M1,107,504,7.0,,1,,,0,0,,,1,,1
+fire28,M0,781,5676,25.0,4201,0,3420,136.8,0,0,1,3420,0,3420,0
+fire28,M1,781,5676,25.0,4201,0,3420,136.8,0,0,,3420,0,3420,0

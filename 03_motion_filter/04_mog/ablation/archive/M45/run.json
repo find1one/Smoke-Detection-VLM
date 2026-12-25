@@ -1,0 +1,39 @@
+{
+  "reference_revision": "5b5270b642e70b71cd2e2b2ecc4b666807191443",
+  "script_sha256": "ed4b0ce4584577ee0f3da73e0dc090351e490002c7b1f057b48580d07b49b502",
+  "scores_sha256": "ed10b4887349aa79fd32bd5a91eed6d78c48a5a7116d702552c44004dc33436e",
+  "reference_sha256": "49e45eabbad63ec2ccf7be4c007259d08bee8c8e9d98821705100099007ffda0",
+  "python": "3.12.6",
+  "platform": "win32",
+  "cv": "4.10.0",
+  "numpy": "2.1.2",
+  "pair": "45",
+  "methods": {
+    "M4": "GRAY then Gaussian 5x5",
+    "M5": "GRAY only"
+  },
+  "params": {
+    "history": 60,
+    "varThreshold": 16,
+    "detectShadows": false
+  },
+  "learningRate_after_warmup": 0.0,
+  "warmup_auto_frames": 30,
+  "opening": "3x3 ones",
+  "area_ratio": 0.0005,
+  "first": "learn and force keep; peak_px placeholder 0; excluded from miss attribution",
+  "threads_per_video": 1,
+  "workers": 4,
+  "cache_notes": {
+    "Qwen": "verified, fixed full-frame predictions only",
+    "YOLO": "verified, fixed full-frame predictions only"
+  },
+  "paired_elapsed_s": 491.323,
+  "timer_scope": "cache reading plus paired video processing, excluding final reports; no model inference",
+  "stage_rule": "positive misses: no_raw, removed_open, small_peak are mutually exclusive",
+  "unit": "percent (0..100); event frames one-based, frame_idx zero-based; delays in playback time",
+  "pair_check": "PASS",
+  "warmup_frame_mismatches": 0,
+  "warmup_frames_compared": 330,
+  "fps_mismatches": []
+}

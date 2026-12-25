@@ -1,0 +1,9 @@
+{
+  "name": "M5_050",
+  "history": 60, "varThreshold": 16, "detectShadows": false,
+  "grayscale": "BGR2GRAY", "gaussian": false,
+  "warmup_frames": 30, "warmup_learning_rate": -1,
+  "learning_rate_after_warmup": 0,
+  "open_kernel": [3,3], "connectivity": 8,
+  "area": 0.0005, "force_first": true
+}
